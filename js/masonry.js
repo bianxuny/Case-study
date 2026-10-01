@@ -79,7 +79,10 @@ export function createGallerySection(section, items, locale, emptyLabel, preview
   el.innerHTML = `
     <div class="cds-grid">
       <div class="section-header col-span-16">
-        <h2 class="section-header__title text-heading-05" id="${section.id}-title">${txt(section.title, locale)}</h2>
+        <div class="section-header__heading">
+          ${section.chapter ? `<p class="section-header__chapter text-label-01">${txt(section.chapter, locale)}</p>` : ''}
+          <h2 class="section-header__title text-heading-05" id="${section.id}-title">${txt(section.title, locale)}</h2>
+        </div>
         <div class="section-header__descriptions">
           ${section.subtitle ? `<p class="content-description__copy text-body-02 text-text-secondary">${txt(section.subtitle, locale)}</p>` : ''}
         </div>

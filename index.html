@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Jiayi's Case Study — Product Designer · Rapid Prototyper。医疗 MVP、工业 B 端、实验室自动化。">
-  <title>Jiayi's Case Study — Portfolio</title>
+  <title>Jiayi's Case Study</title>
   <link rel="icon" type="image/png" href="assets/images/header-avatar.png">
   <link rel="apple-touch-icon" href="assets/images/header-avatar.png">
   <script>
@@ -81,7 +81,6 @@
       <a class="site-header__logo" href="#overview">
         <img class="site-header__avatar" src="assets/images/header-avatar.png" alt="" width="28" height="28" decoding="async" />
         <span class="site-header__name" data-field="meta.name">Jiayi's Case Study</span>
-        <span class="site-header__beta text-label-01">Beta</span>
       </a>
       <div class="site-header__tools">
         <button type="button" class="site-header__theme" id="theme-toggle" aria-label="切换到深色模式">
@@ -175,7 +174,6 @@
             <p class="content-description__copy text-body-02 text-text-secondary" data-about="bio"></p>
           </div>
         </div>
-        <ul class="about-contact col-span-16" id="about-contact" hidden></ul>
         <div class="col-span-16">
           <div class="masonry masonry--text" id="highlights-grid" role="list"></div>
         </div>
@@ -185,13 +183,25 @@
   </main>
 
   <footer class="site-footer" id="contact">
-    <div class="site-footer__inner">
-      <div class="site-footer__top">
-        <div class="site-footer__brand">
-          <p class="site-footer__open text-label-01" id="footer-open-to-work" hidden></p>
-          <p class="site-footer__copy">&copy; <span id="year"></span> <span data-field="meta.name">Jiayi's Case Study</span> · <span id="footer-role">Product & UX Designer</span></p>
-        </div>
-        <nav class="site-footer__links" id="footer-links" aria-label="Contact"></nav>
+    <div class="site-footer__lead cds-grid">
+      <div class="col-span-16">
+        <p class="site-footer__status text-label-01" id="footer-open-to-work" hidden>
+          <span class="site-footer__status-mark" aria-hidden="true"></span>
+          <span id="footer-open-text"></span>
+        </p>
+        <h2 class="site-footer__title text-fluid-display-01">
+          <span id="footer-close-lead">下一个篇章，</span>
+          <span class="text-gradient-blue" id="footer-close-accent">延续着...</span>
+        </h2>
+      </div>
+    </div>
+    <div class="cds-grid">
+      <nav class="site-footer__index col-span-16" id="footer-links" aria-label="联系"></nav>
+    </div>
+    <div class="site-footer__colophon cds-grid">
+      <div class="site-footer__colophon-row col-span-16">
+        <p class="site-footer__copy text-label-01">&copy; <span id="year"></span> <span data-field="meta.name">Jiayi's Case Study</span> · <span id="footer-role">产品 & UX 设计师</span></p>
+        <a class="site-footer__return text-label-01" id="footer-return" href="#overview">回到概述</a>
       </div>
     </div>
   </footer>

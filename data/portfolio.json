@@ -25,66 +25,110 @@
       "en": "Open to Product / UX roles · 2026"
     }
   },
-  "featuredProjects": ["xtalpi-glovebox", "siemens-siepa"],
+  "featuredProjects": [
+    "xtalpi-glovebox",
+    "siemens-siepa"
+  ],
   "heroCarousel": {
     "autoplay": true,
     "interval": 5000,
     "slides": [
-      { "blank": true },
+      {
+        "blank": true
+      },
       {
         "src": "assets/images/hero-slide-1.webp",
-        "alt": { "zh": "作品展示 1", "en": "Work showcase 1" }
+        "alt": {
+          "zh": "作品展示 1",
+          "en": "Work showcase 1"
+        }
       },
       {
         "src": "assets/images/hero-slide-1.5.webp",
-        "alt": { "zh": "作品展示 1.5", "en": "Work showcase 1.5" }
+        "alt": {
+          "zh": "作品展示 1.5",
+          "en": "Work showcase 1.5"
+        }
       },
       {
         "src": "assets/images/hero-slide-2.webp",
-        "alt": { "zh": "作品展示 2", "en": "Work showcase 2" }
+        "alt": {
+          "zh": "作品展示 2",
+          "en": "Work showcase 2"
+        }
       },
       {
         "src": "assets/images/hero-slide-3.webp",
-        "alt": { "zh": "作品展示 3", "en": "Work showcase 3" }
+        "alt": {
+          "zh": "作品展示 3",
+          "en": "Work showcase 3"
+        }
       },
       {
         "src": "assets/images/hero-slide-4.webp",
-        "alt": { "zh": "作品展示 4", "en": "Work showcase 4" }
+        "alt": {
+          "zh": "作品展示 4",
+          "en": "Work showcase 4"
+        }
       },
       {
         "type": "video",
         "src": "assets/images/hero-slide-5.mp4",
-        "alt": { "zh": "作品展示 5", "en": "Work showcase 5" }
+        "alt": {
+          "zh": "作品展示 5",
+          "en": "Work showcase 5"
+        }
       },
       {
         "type": "video",
         "src": "assets/images/hero-slide-6.mp4",
-        "alt": { "zh": "作品展示 6", "en": "Work showcase 6" }
+        "alt": {
+          "zh": "作品展示 6",
+          "en": "Work showcase 6"
+        }
       },
       {
         "src": "assets/images/hero-slide-7.webp",
-        "alt": { "zh": "作品展示 7", "en": "Work showcase 7" }
+        "alt": {
+          "zh": "作品展示 7",
+          "en": "Work showcase 7"
+        }
       },
       {
         "src": "assets/images/hero-slide-8.webp",
-        "alt": { "zh": "作品展示 8", "en": "Work showcase 8" }
+        "alt": {
+          "zh": "作品展示 8",
+          "en": "Work showcase 8"
+        }
       },
       {
         "src": "assets/images/hero-slide-9.webp",
-        "alt": { "zh": "作品展示 9", "en": "Work showcase 9" }
+        "alt": {
+          "zh": "作品展示 9",
+          "en": "Work showcase 9"
+        }
       }
     ]
   },
   "timeline": {
-    "label": { "zh": "经历", "en": "Experience" },
+    "label": {
+      "zh": "经历",
+      "en": "Experience"
+    },
     "items": [
       {
         "kind": "work",
         "start": "2025-12",
         "end": "present",
         "icon": "🧪",
-        "org": { "zh": "晶泰科技（实验室自动化）", "en": "XtalPi (Lab Automation)" },
-        "title": { "zh": "软件产品经理", "en": "Software Product Manager" },
+        "org": {
+          "zh": "晶泰科技（实验室自动化）",
+          "en": "XtalPi (Lab Automation)"
+        },
+        "title": {
+          "zh": "软件产品经理",
+          "en": "Software Product Manager"
+        },
         "url": "https://www.xtalpi.com/"
       },
       {
@@ -92,24 +136,42 @@
         "start": "2025-07",
         "end": "2025-12",
         "icon": "🏭",
-        "org": { "zh": "西门子（数字化工业）", "en": "Siemens Digital Industries" },
-        "title": { "zh": "用户体验设计师", "en": "UX Designer" },
+        "org": {
+          "zh": "西门子（数字化工业）",
+          "en": "Siemens Digital Industries"
+        },
+        "title": {
+          "zh": "用户体验设计师",
+          "en": "UX Designer"
+        },
         "url": "https://www.siemens.com/cn/zh/company/about/businesses/digital-industries.html"
       },
       {
         "kind": "education",
         "start": "2024",
         "end": "2026",
-        "org": { "zh": "伦敦艺术大学", "en": "University of the Arts London" },
-        "title": { "zh": "创意计算机 硕士", "en": "MA Creative Computing" },
+        "org": {
+          "zh": "伦敦艺术大学",
+          "en": "University of the Arts London"
+        },
+        "title": {
+          "zh": "创意计算机 硕士",
+          "en": "MA Creative Computing"
+        },
         "url": "https://www.arts.ac.uk/"
       },
       {
         "kind": "education",
         "start": "2019",
         "end": "2023",
-        "org": { "zh": "上海视觉艺术学院", "en": "Shanghai Institute of Visual Arts" },
-        "title": { "zh": "产品设计 本科", "en": "BA Product Design" },
+        "org": {
+          "zh": "上海视觉艺术学院",
+          "en": "Shanghai Institute of Visual Arts"
+        },
+        "title": {
+          "zh": "产品设计 本科",
+          "en": "BA Product Design"
+        },
         "url": "https://www.siva.edu.cn/"
       },
       {
@@ -117,8 +179,14 @@
         "start": "2022-12",
         "end": "2023-08",
         "icon": "🩻",
-        "org": { "zh": "西门子医疗（上海创新中心）", "en": "Siemens Healthineers (Shanghai Innovation Center)" },
-        "title": { "zh": "产品设计师", "en": "Product Designer" },
+        "org": {
+          "zh": "西门子医疗（上海创新中心）",
+          "en": "Siemens Healthineers (Shanghai Innovation Center)"
+        },
+        "title": {
+          "zh": "产品设计师",
+          "en": "Product Designer"
+        },
         "url": "https://www.siemens-healthineers.cn/shanghai-innovation-center"
       },
       {
@@ -126,42 +194,87 @@
         "start": "2022-06",
         "end": "2022-10",
         "icon": "🚙",
-        "org": { "zh": "奇瑞捷豹路虎", "en": "Chery Jaguar Land Rover" },
-        "title": { "zh": "座舱设计师", "en": "Cockpit Designer" },
+        "org": {
+          "zh": "奇瑞捷豹路虎",
+          "en": "Chery Jaguar Land Rover"
+        },
+        "title": {
+          "zh": "座舱设计师",
+          "en": "Cockpit Designer"
+        },
         "url": "https://www.cheryjaguarlandrover.com/"
       }
     ]
   },
   "stats": [
     {
-      "label": { "zh": "设计实践", "en": "Experience" },
+      "label": {
+        "zh": "设计实践",
+        "en": "Experience"
+      },
       "value": "3",
-      "suffix": { "zh": "年", "en": " yr" },
-      "footnote": { "zh": "2023 — 2026", "en": "2023 — 2026" }
+      "suffix": {
+        "zh": "年",
+        "en": " yr"
+      },
+      "footnote": {
+        "zh": "2023 — 2026",
+        "en": "2023 — 2026"
+      }
     },
     {
-      "label": { "zh": "Case Study", "en": "Case studies" },
+      "label": {
+        "zh": "Case Study",
+        "en": "Case studies"
+      },
       "value": "9",
-      "suffix": { "zh": "", "en": "" },
-      "footnote": { "zh": "医疗 · 工业 · Demo", "en": "Medical · Industrial · Demo" }
+      "suffix": {
+        "zh": "",
+        "en": ""
+      },
+      "footnote": {
+        "zh": "医疗 · 工业 · Demo",
+        "en": "Medical · Industrial · Demo"
+      }
     },
     {
-      "label": { "zh": "核心场景", "en": "Core domains" },
+      "label": {
+        "zh": "核心场景",
+        "en": "Core domains"
+      },
       "value": "3",
-      "suffix": { "zh": "类", "en": "" },
-      "footnote": { "zh": "医疗 MVP · 数据管道 · 原型验证", "en": "Medical MVP · Data · Prototyping" }
+      "suffix": {
+        "zh": "类",
+        "en": ""
+      },
+      "footnote": {
+        "zh": "医疗 MVP · 数据管道 · 原型验证",
+        "en": "Medical MVP · Data · Prototyping"
+      }
     },
     {
-      "label": { "zh": "教育", "en": "Education" },
+      "label": {
+        "zh": "教育",
+        "en": "Education"
+      },
       "value": "MA",
-      "suffix": { "zh": "", "en": "" },
-      "footnote": { "zh": "UAL CCI · SIVA 产品设计", "en": "UAL CCI · SIVA Product Design" }
+      "suffix": {
+        "zh": "",
+        "en": ""
+      },
+      "footnote": {
+        "zh": "UAL CCI · SIVA 产品设计",
+        "en": "UAL CCI · SIVA Product Design"
+      }
     }
   ],
   "highlights": [
     {
       "index": "01",
-      "title": { "zh": "Demo · 快速验证", "en": "Demo · Rapid validation" },
+      "title": {
+        "zh": "Demo · 快速验证",
+        "en": "Demo · Rapid validation"
+      },
       "text": {
         "zh": "Cursor / Vibe Coding / Figma——先把想法做成可验证数据的 Demo，再推动迭代。",
         "en": "Cursor, Vibe Coding, Figma—turn ideas into data-verifiable demos first, then drive iteration."
@@ -169,7 +282,10 @@
     },
     {
       "index": "02",
-      "title": { "zh": "医疗 · 规范落地", "en": "Medical · Spec-ready delivery" },
+      "title": {
+        "zh": "医疗 · 规范落地",
+        "en": "Medical · Spec-ready delivery"
+      },
       "text": {
         "zh": "DR 长骨拼接 MVP、临床路径装置——懂医疗流程、人因与 DFE，从 PRD 到可演示原型。",
         "en": "DR long-leg MVP and clinical pathway devices—healthcare workflows, DFE, PRD to demo-ready prototypes."
@@ -177,7 +293,10 @@
     },
     {
       "index": "03",
-      "title": { "zh": "工业 · 数据管道", "en": "Industrial · Data pipelines" },
+      "title": {
+        "zh": "工业 · 数据管道",
+        "en": "Industrial · Data pipelines"
+      },
       "text": {
         "zh": "SiePA 预测维护、晶泰手套箱与化合物管理——组件规范、大屏/移动端、数据可视化。",
         "en": "SiePA predictive maintenance, XtalPi glove box—design systems, dashboards, mobile, and data viz end-to-end."
@@ -185,7 +304,10 @@
     },
     {
       "index": "04",
-      "title": { "zh": "Design System", "en": "Design System" },
+      "title": {
+        "zh": "Design System",
+        "en": "Design System"
+      },
       "text": {
         "zh": "西门子工业视觉规范、3D 设备标准、2.5D 模块化设备、Copilot IP——复杂系统的一致性。",
         "en": "Siemens industrial visual specs, 3D device standards, 2.5D modular equipment, Copilot IP—consistency across complex systems."
@@ -194,7 +316,10 @@
   ],
   "skillPipeline": {
     "layout": "hourglass",
-    "title": { "zh": "我的用户旅程", "en": "My Journey" },
+    "title": {
+      "zh": "我的用户旅程",
+      "en": "My Journey"
+    },
     "subtitle": {
       "zh": "我想用这个沙漏结构表达——以 AI 工具实践与探索的多元输入；腰部以经验与沉淀充当门控，压缩噪声、提炼判断；下方将知识释放为业务场景的落地应用与快速迭代，并持续回流。",
       "en": "I use this hourglass to express my path—diverse input from AI tool practice and exploration; a waist of experience and accumulated judgment that filters noise and refines decisions; below, knowledge released into real business scenarios, rapid iteration, and continuous feedback upstream."
@@ -202,80 +327,242 @@
     "zones": [
       {
         "id": "input",
-        "label": { "zh": "探索与实践", "en": "Explore & practice" },
+        "label": {
+          "zh": "探索与实践",
+          "en": "Explore & practice"
+        },
         "groups": [
           {
             "id": "capabilities",
-            "label": { "zh": "能力架构", "en": "Capability stack" },
-            "groupTitle": { "zh": "约束之间，找路径", "en": "Paths amid constraints" },
+            "label": {
+              "zh": "能力架构",
+              "en": "Capability stack"
+            },
+            "groupTitle": {
+              "zh": "约束之间，找路径",
+              "en": "Paths amid constraints"
+            },
             "nodes": [
-              { "label": { "zh": "医疗 · 工业 · 实验室语境", "en": "Healthcare · Industrial · Lab" } },
-              { "label": { "zh": "复杂系统的清晰化", "en": "Clarity in complex systems" } },
-              { "label": { "zh": "图形化与数据管道", "en": "Graphics & data pipelines" } },
-              { "label": { "zh": "人因与规范落地", "en": "HFI & spec-ready delivery" } }
+              {
+                "label": {
+                  "zh": "医疗 · 工业 · 实验室语境",
+                  "en": "Healthcare · Industrial · Lab"
+                }
+              },
+              {
+                "label": {
+                  "zh": "复杂系统的清晰化",
+                  "en": "Clarity in complex systems"
+                }
+              },
+              {
+                "label": {
+                  "zh": "图形化与数据管道",
+                  "en": "Graphics & data pipelines"
+                }
+              },
+              {
+                "label": {
+                  "zh": "人因与规范落地",
+                  "en": "HFI & spec-ready delivery"
+                }
+              }
             ]
           },
           {
             "id": "tools",
-            "label": { "zh": "实践工具", "en": "Tools in hand" },
-            "groupTitle": { "zh": "所想快速还原", "en": "Ideas, quickly made real" },
+            "label": {
+              "zh": "实践工具",
+              "en": "Tools in hand"
+            },
+            "groupTitle": {
+              "zh": "所想快速还原",
+              "en": "Ideas, quickly made real"
+            },
             "nodes": [
-              { "label": { "zh": "界面与原型 · Figma", "en": "UI & prototypes · Figma" } },
-              { "label": { "zh": "轻量前端栈 · Cursor · Skills", "en": "Lightweight front-end · Cursor · Skills" } },
-              { "label": { "zh": "Rhino · 3D 打印", "en": "Rhino · 3D printing" } },
-              { "label": { "zh": "图形引擎 · SVG · Sim2Real", "en": "Graphics engine · SVG · Sim2Real" } }
+              {
+                "label": {
+                  "zh": "界面与原型 · Figma",
+                  "en": "UI & prototypes · Figma"
+                }
+              },
+              {
+                "label": {
+                  "zh": "轻量前端栈 · Cursor · Skills",
+                  "en": "Lightweight front-end · Cursor · Skills"
+                }
+              },
+              {
+                "label": {
+                  "zh": "Rhino · 3D 打印",
+                  "en": "Rhino · 3D printing"
+                }
+              },
+              {
+                "label": {
+                  "zh": "图形引擎 · SVG · Sim2Real",
+                  "en": "Graphics engine · SVG · Sim2Real"
+                }
+              }
             ]
           },
           {
             "id": "ai-workflow",
-            "label": { "zh": "AI 探索", "en": "AI exploration" },
-            "groupTitle": { "zh": "搜索 · 实践 · 应用", "en": "Search · Practice · Apply" },
+            "label": {
+              "zh": "AI 探索",
+              "en": "AI exploration"
+            },
+            "groupTitle": {
+              "zh": "搜索 · 实践 · 应用",
+              "en": "Search · Practice · Apply"
+            },
             "nodes": [
-              { "label": { "zh": "Vibe Coding 工作流", "en": "Vibe Coding workflow" } },
-              { "label": { "zh": "AI Co-work", "en": "AI Co-work" } },
-              { "label": { "zh": "想法 → 可验证 Demo", "en": "Ideas → verifiable demos" } },
-              { "label": { "zh": "AI 辅助创作", "en": "AI-assisted creation" } }
+              {
+                "label": {
+                  "zh": "Vibe Coding 工作流",
+                  "en": "Vibe Coding workflow"
+                }
+              },
+              {
+                "label": {
+                  "zh": "AI Co-work",
+                  "en": "AI Co-work"
+                }
+              },
+              {
+                "label": {
+                  "zh": "想法 → 可验证 Demo",
+                  "en": "Ideas → verifiable demos"
+                }
+              },
+              {
+                "label": {
+                  "zh": "AI 辅助创作",
+                  "en": "AI-assisted creation"
+                }
+              }
             ]
           }
         ]
       },
       {
         "id": "gate",
-        "label": { "zh": "门控 · 沉淀", "en": "Gate · Distilled" },
-        "groupTitle": { "zh": "过滤器", "en": "Filter" },
+        "label": {
+          "zh": "门控 · 沉淀",
+          "en": "Gate · Distilled"
+        },
+        "groupTitle": {
+          "zh": "过滤器",
+          "en": "Filter"
+        },
         "nodes": [
-          { "label": { "zh": "场景直觉与约束判断", "en": "Scene intuition & constraint judgment" } },
-          { "label": { "zh": "规范与设计标准内化", "en": "Internalized specs & design standards" } },
-          { "label": { "zh": "可复用模块沉淀", "en": "Reusable module accumulation" } },
-          { "label": { "zh": "数据管道建模思维", "en": "Data-pipeline modeling mindset" } }
+          {
+            "label": {
+              "zh": "场景直觉与约束判断",
+              "en": "Scene intuition & constraint judgment"
+            }
+          },
+          {
+            "label": {
+              "zh": "规范与设计标准内化",
+              "en": "Internalized specs & design standards"
+            }
+          },
+          {
+            "label": {
+              "zh": "可复用模块沉淀",
+              "en": "Reusable module accumulation"
+            }
+          },
+          {
+            "label": {
+              "zh": "数据管道建模思维",
+              "en": "Data-pipeline modeling mindset"
+            }
+          }
         ]
       },
       {
         "id": "output",
-        "label": { "zh": "落地与迭代", "en": "Land & iterate" },
+        "label": {
+          "zh": "落地与迭代",
+          "en": "Land & iterate"
+        },
         "groups": [
           {
             "id": "delivery",
             "theme": "purple",
-            "label": { "zh": "业务落地", "en": "Business delivery" },
-            "groupTitle": { "zh": "场景串联，闭环交付", "en": "Connect scenes · Close the loop" },
+            "label": {
+              "zh": "业务落地",
+              "en": "Business delivery"
+            },
+            "groupTitle": {
+              "zh": "场景串联，闭环交付",
+              "en": "Connect scenes · Close the loop"
+            },
             "nodes": [
-              { "label": { "zh": "业务诉求对齐", "en": "Align with business needs" } },
-              { "label": { "zh": "体验与数据协同", "en": "Experience & data in sync" } },
-              { "label": { "zh": "Demo 推进至可交付", "en": "Demo to deliverable" } },
-              { "label": { "zh": "快速迭代验证", "en": "Rapid iteration & validation" } }
+              {
+                "label": {
+                  "zh": "业务诉求对齐",
+                  "en": "Align with business needs"
+                }
+              },
+              {
+                "label": {
+                  "zh": "体验与数据协同",
+                  "en": "Experience & data in sync"
+                }
+              },
+              {
+                "label": {
+                  "zh": "Demo 推进至可交付",
+                  "en": "Demo to deliverable"
+                }
+              },
+              {
+                "label": {
+                  "zh": "快速迭代验证",
+                  "en": "Rapid iteration & validation"
+                }
+              }
             ]
           },
           {
             "id": "future",
             "theme": "purple",
-            "label": { "zh": "持续探索", "en": "What's next" },
-            "groupTitle": { "zh": "数据先行，千变万化", "en": "Data first, ever-changing" },
+            "label": {
+              "zh": "持续探索",
+              "en": "What's next"
+            },
+            "groupTitle": {
+              "zh": "数据先行，千变万化",
+              "en": "Data first, ever-changing"
+            },
             "nodes": [
-              { "label": { "zh": "自动化实验", "en": "Automated experiments" } },
-              { "label": { "zh": "穿戴式交互产品", "en": "Wearable interactive products" } },
-              { "label": { "zh": "无障碍 · 多模态交互", "en": "Accessibility · Multimodal interaction" } },
-              { "label": { "zh": "机械臂与具身应用", "en": "Robotic arms & embodied AI" } }
+              {
+                "label": {
+                  "zh": "自动化实验",
+                  "en": "Automated experiments"
+                }
+              },
+              {
+                "label": {
+                  "zh": "穿戴式交互产品",
+                  "en": "Wearable interactive products"
+                }
+              },
+              {
+                "label": {
+                  "zh": "无障碍 · 多模态交互",
+                  "en": "Accessibility · Multimodal interaction"
+                }
+              },
+              {
+                "label": {
+                  "zh": "机械臂与具身应用",
+                  "en": "Robotic arms & embodied AI"
+                }
+              }
             ]
           }
         ]
@@ -288,12 +575,18 @@
     "email": "bianxuny@gmail.com",
     "phone": "15268353512",
     "sidebarImage": "assets/images/about.png",
-    "sidebarImageAlt": { "zh": "钱加义", "en": "Jiayi Qian" },
+    "sidebarImageAlt": {
+      "zh": "钱加义",
+      "en": "Jiayi Qian"
+    },
     "sidebarGreeting": {
       "zh": "嗨，我是加义。",
       "en": "Hi — It's Jiayi."
     },
-    "sidebarName": { "zh": "加义", "en": "Jiayi" },
+    "sidebarName": {
+      "zh": "加义",
+      "en": "Jiayi"
+    },
     "sidebarSummary": {
       "zh": "产品经理与产品设计师，聚焦医疗、工业 B 端与实验室自动化。",
       "en": "Product manager and designer across healthcare, industrial B2B, and lab automation."
@@ -313,14 +606,28 @@
       ]
     },
     "focus": {
-      "zh": ["医疗 & 实验室 DFE", "B 端 Dashboard / 移动端", "化合物数据管道", "MVP · PRD · Design System"],
-      "en": ["Healthcare & lab DFE", "B2B dashboard / mobile", "Compound data pipelines", "MVP · PRD · Design System"]
+      "zh": [
+        "医疗 & 实验室 DFE",
+        "B 端 Dashboard / 移动端",
+        "化合物数据管道",
+        "MVP · PRD · Design System"
+      ],
+      "en": [
+        "Healthcare & lab DFE",
+        "B2B dashboard / mobile",
+        "Compound data pipelines",
+        "MVP · PRD · Design System"
+      ]
     }
   },
   "sections": [
     {
       "id": "medical",
-      "title": { "zh": "医疗 · MVP 原型", "en": "Medical · MVP prototypes" },
+      "chapter": "CHAPTER 1",
+      "title": {
+        "zh": "医疗 · MVP 原型",
+        "en": "Medical · MVP prototypes"
+      },
       "subtitle": {
         "zh": "实验室自动化 · 放射 · 临床路径 · 从 0 到 1 可演示交付",
         "en": "Lab automation · Radiology · Clinical pathways · Demo-ready from zero to one"
@@ -328,7 +635,11 @@
     },
     {
       "id": "industrial",
-      "title": { "zh": "工业 · 系统与数据", "en": "Industrial · Systems & data" },
+      "chapter": "CHAPTER 2",
+      "title": {
+        "zh": "工业 · Design System",
+        "en": "Industrial · Design System"
+      },
       "subtitle": {
         "zh": "SiePA · 组件规范与走查",
         "en": "SiePA · Components & design reviews"
@@ -336,7 +647,11 @@
     },
     {
       "id": "demo",
-      "title": { "zh": "Demo · 研究验证", "en": "Demo · Research validation" },
+      "chapter": "CHAPTER 3",
+      "title": {
+        "zh": "Demo · 研究验证",
+        "en": "Demo · Research validation"
+      },
       "subtitle": {
         "zh": "交互原型与技术 Demo，验证想法可行性",
         "en": "Interactive prototypes and technical demos to validate ideas"
@@ -354,7 +669,10 @@
         "assets/images/xtalpi-glovebox-2.jpg",
         "assets/images/xtalpi-glovebox-3.jpg"
       ],
-      "title": { "zh": "Glove Box · 化合物筛选", "en": "Glove Box · Compound screening" },
+      "title": {
+        "zh": "Glove Box · 化合物筛选",
+        "en": "Glove Box · Compound screening"
+      },
       "summary": {
         "zh": "化合物条件筛选与手套箱操控界面，串联从 Agent 下发实验设计到自动化实验全流程。",
         "en": "Compound condition screening and glove box control UI—from Agent-driven experiment design through automated experiment execution."
@@ -401,7 +719,10 @@
       },
       "highlights": [
         {
-          "title": { "zh": "全流程闭环", "en": "End-to-end lab loop" },
+          "title": {
+            "zh": "全流程闭环",
+            "en": "End-to-end lab loop"
+          },
           "text": {
             "zh": "串联「推荐—设计—执行—分析—多轮优化—报告」全流程，与手套箱自动化联动，形成自主实验室闭环。",
             "en": "Connected recommend → design → execute → analyze → multi-round optimization → report, integrated with glove box automation for an autonomous lab closed loop."
@@ -412,14 +733,20 @@
             "type": "video",
             "src": "assets/images/xtalpi-glovebox-4.mp4"
           },
-          "title": { "zh": "创新体验升级", "en": "Innovative experience upgrade" },
+          "title": {
+            "zh": "创新体验升级",
+            "en": "Innovative experience upgrade"
+          },
           "text": {
             "zh": "复杂场景下通过 step 步骤引导用户执行，创建 AI 生成辅助 GIF 插图引导用户打包出料等人工操作。",
             "en": "In complex scenarios, guide users through step-by-step flows—AI-generated GIF illustrations support manual operations such as packaging and material discharge."
           }
         },
         {
-          "title": { "zh": "Agent · 实验设计", "en": "Agent · Experiment design" },
+          "title": {
+            "zh": "Agent · 实验设计",
+            "en": "Agent · Experiment design"
+          },
           "text": {
             "zh": "设计并优化实验设计 Agent 会话与谱图生成，提升实验方案迭代效率。",
             "en": "Designed and optimized experiment-design Agent conversations and spectrum generation to speed up protocol iteration."
@@ -430,7 +757,10 @@
             "type": "video",
             "src": "assets/images/xtalpi-glovebox-5.mp4"
           },
-          "title": { "zh": "2.5D 图形化 · SVG 引擎与资源树", "en": "2.5D graphics · SVG engine & resource tree" },
+          "title": {
+            "zh": "2.5D 图形化 · SVG 引擎与资源树",
+            "en": "2.5D graphics · SVG engine & resource tree"
+          },
           "text": {
             "zh": "基于 SVG 引擎设计 2.5D 图形化各设备模块，与资源树绑定——支持模块资源详情查看，统一点位 / 槽位 / 托盘 / 试管状态与类型展示，并定义状态机等核心组件样式规范。",
             "en": "Built 2.5D graphical device modules on an SVG engine, bound to the resource tree—module-level resource inspection with unified point, slot, tray, and tube status/type views, plus state-machine and core component style definitions."
@@ -441,21 +771,30 @@
             "type": "image",
             "src": "assets/images/xtalpi-glovebox-6.jpg"
           },
-          "title": { "zh": "安全与合规设计", "en": "Safety & compliance" },
+          "title": {
+            "zh": "安全与合规设计",
+            "en": "Safety & compliance"
+          },
           "text": {
             "zh": "建立配色系统；设计出入库流程弹窗与分步引导，划定安全边界——覆盖急停恢复等异常处理、维护模式管理，以及损耗部件统计与更换倒计时。",
             "en": "Defined a color system plus inbound/outbound modals with step-by-step guidance; set safety boundaries—e-stop recovery and exception flows, maintenance mode management, and wear-part tracking with replacement countdowns."
           }
         },
         {
-          "title": { "zh": "耗材与状态监测", "en": "Consumables & status monitoring" },
+          "title": {
+            "zh": "耗材与状态监测",
+            "en": "Consumables & status monitoring"
+          },
           "text": {
             "zh": "垃圾桶、Tip 头、稀释剂等耗材与设备状态实时监测；接入内仓摄像头画面，以百分比等方式呈现余量，帮助一线人员快速掌握设备健康度。",
             "en": "Real-time monitoring for consumables (waste bin, tip heads, diluent) and device health—internal camera feeds and percentage-level displays so operators grasp equipment status at a glance."
           }
         },
         {
-          "title": { "zh": "跨职能协同 · 初代落地", "en": "Cross-functional · v1 rollout" },
+          "title": {
+            "zh": "跨职能协同 · 初代落地",
+            "en": "Cross-functional · v1 rollout"
+          },
           "text": {
             "zh": "深度配合控制、调度、机械与前端工程师，参与初代软硬件产品规划与设计，从概念到可部署方案一并推进，最终实现工厂落地。",
             "en": "Partnered closely with controls, scheduling, mechanical, and frontend engineers on v1 hardware–software planning and design—from concept through deployable specs to on-site factory rollout."
@@ -463,8 +802,21 @@
         }
       ],
       "tags": {
-        "zh": ["实验室", "Agent", "2.5D", "数据管道", "礼来制药", "B端"],
-        "en": ["Lab", "Agent", "Data pipeline", "Eli Lilly", "B2B"]
+        "zh": [
+          "实验室",
+          "Agent",
+          "2.5D",
+          "数据管道",
+          "礼来制药",
+          "B端"
+        ],
+        "en": [
+          "Lab",
+          "Agent",
+          "Data pipeline",
+          "Eli Lilly",
+          "B2B"
+        ]
       }
     },
     {
@@ -472,7 +824,10 @@
       "section": "medical",
       "cover": "assets/images/neo-dispenser-0.webp",
       "src": "assets/images/neo-dispenser-0.webp",
-      "title": { "zh": "Neo Dispenser · 灵动勺", "en": "Neo Dispenser · Smart Spoon" },
+      "title": {
+        "zh": "Neo Dispenser · 灵动勺",
+        "en": "Neo Dispenser · Smart Spoon"
+      },
       "summary": {
         "zh": "负责加粉、加液实验设计与图形化软件操控台面设计，并组织设计评审和开发上线支持。",
         "en": "Owned powder and liquid dispensing experiment design and graphical software control UI—and led design reviews plus development launch support."
@@ -493,28 +848,40 @@
               "src": "assets/images/neo-dispenser-3.mp4"
             }
           ],
-          "title": { "zh": "毫克级加粉标准品", "en": "Milligram-scale standard product" },
+          "title": {
+            "zh": "毫克级加粉标准品",
+            "en": "Milligram-scale standard product"
+          },
           "text": {
             "zh": "面向药企毫克级粉末分装场景，覆盖加粉与加液双模式，打通上料入库到结果出库的完整实验链路，将复杂投料流程产品化为可复用标准能力。",
             "en": "Built for pharma milligram powder dispensing—powder and liquid modes in one product, with a full pipeline from loading to results that turns complex dosing into a reusable, shippable capability."
           }
         },
         {
-          "title": { "zh": "CSV + Mapview 双模设计", "en": "CSV + Mapview dual design" },
+          "title": {
+            "zh": "CSV + Mapview 双模设计",
+            "en": "CSV + Mapview dual design"
+          },
           "text": {
             "zh": "CSV 支持批量自定义与灵活复用，Mapview 图形化台面降低上手门槛；两种路径兼顾效率与直观性，让实验员能更快完成方案配置与迭代。",
             "en": "CSV for batch custom setup and reuse; Mapview graphical UI for intuitive, low-friction design—two paths that balance speed and clarity so operators configure and iterate experiments faster."
           }
         },
         {
-          "title": { "zh": "PlateMap 精准映射", "en": "PlateMap precision mapping" },
+          "title": {
+            "zh": "PlateMap 精准映射",
+            "en": "PlateMap precision mapping"
+          },
           "text": {
             "zh": "将托盘孔位、试管与加样任务一一对应，支持 1 对 1 / 1 对 N 映射与多实验组管理；物理资源与软件逻辑对齐，减少错配与返工。",
             "en": "Aligns tray wells, tubes, and dosing tasks with 1:1 and 1:N mapping plus multi-group runs—physical resources matched to software logic to cut mis-mapping and rework."
           }
         },
         {
-          "title": { "zh": "先校验、再执行、可追踪", "en": "Validate first, execute, trace results" },
+          "title": {
+            "zh": "先校验、再执行、可追踪",
+            "en": "Validate first, execute, trace results"
+          },
           "text": {
             "zh": "执行前完成资源充足性与规则校验，避免无效上机；运行中 Mapview 实时反馈进度与耗材状态，结束后 Result CSV 回传转移量、损耗与时间戳，全程可审计。",
             "en": "Pre-run sufficiency and rule checks prevent wasted runs; live Mapview tracks progress and consumables during execution; Result CSV exports amounts, loss, and timestamps for end-to-end traceability."
@@ -522,8 +889,18 @@
         }
       ],
       "tags": {
-        "zh": ["标准品", "加粉加液", "PlateMap", "图形化操作界面"],
-        "en": ["Standard product", "Powder & liquid", "PlateMap", "Graphical control UI"]
+        "zh": [
+          "标准品",
+          "加粉加液",
+          "PlateMap",
+          "图形化操作界面"
+        ],
+        "en": [
+          "Standard product",
+          "Powder & liquid",
+          "PlateMap",
+          "Graphical control UI"
+        ]
       }
     },
     {
@@ -535,18 +912,27 @@
         "assets/images/hivepi/cover.webp",
         "assets/images/hivepi/hero.png"
       ],
-      "title": { "zh": "HivePi · 中央物料路由", "en": "HivePi · Central material routing" },
+      "title": {
+        "zh": "HivePi · 物料管道仓",
+        "en": "HivePi · Material pipeline vault"
+      },
       "summary": {
-        "zh": "面向实验室的中央物料路由概念系统，探索高密存储与自动化流转。（保密项目，内容有限展示）",
-        "en": "A central material routing concept for labs—exploring high-density storage and automated flow. (Confidential—limited public detail.)"
+        "zh": "面向实验室的物料管道仓概念系统，探索高密存储与自动化流转。（保密项目，内容有限展示）",
+        "en": "A material pipeline vault concept for labs—exploring high-density storage and automated flow. (Confidential—limited public detail.)"
       },
       "description": {
         "zh": "晶泰科技实验室自动化方向的概念项目。负责产品概念与展示层面的信息梳理，更多细节因保密暂不便公开。",
         "en": "A concept project in XtalPi lab automation. I contributed to product concept and presentation structure; further details remain confidential."
       },
       "tags": {
-        "zh": ["实验室", "Concept"],
-        "en": ["Lab", "Concept"]
+        "zh": [
+          "实验室",
+          "Concept"
+        ],
+        "en": [
+          "Lab",
+          "Concept"
+        ]
       }
     },
     {
@@ -558,18 +944,29 @@
       "images": [
         "assets/images/autonomous-lab/cover.webp"
       ],
-      "title": { "zh": "ALO · 自主实验室", "en": "ALO · Autonomous Lab" },
+      "title": {
+        "zh": "ALO · 自主实验室",
+        "en": "ALO · Autonomous Lab"
+      },
       "summary": {
-        "zh": "面向自动化实验室的数字引擎概念，探索任务编排与执行闭环。（保密项目，内容有限展示）",
-        "en": "A digital engine concept for automated labs—exploring task orchestration and closed-loop execution. (Confidential—limited public detail.)"
+        "zh": "面向 24h×7 自动化实验室的执行数字引擎，探索任务编排与湿实验闭环。（保密项目，内容有限展示）",
+        "en": "An execution digital engine for 24×7 automated labs—exploring task orchestration and wet-lab closed loops. (Confidential—limited public detail.)"
       },
       "description": {
-        "zh": "面向自动化实验室的数字引擎系统。通过工站数据管道接口统一接入各工站，以 Agent 驱动实验任务的输入输出与流程编排；底层依托 CLI 自动化执行命令与脚本，完成调度、管控与结果回传。构成从任务定义到执行闭环的整体数字底座。",
-        "en": "A digital engine for automated labs. Workstation data-pipeline interfaces unify access across stations; Agents drive task I/O and workflow orchestration, while CLI automation executes commands and scripts for scheduling, control, and result feedback—forming the end-to-end digital foundation from task definition to execution."
+        "zh": "面向 24h×7 自动化实验室的执行数字引擎，探索任务编排与湿实验闭环。通过工站数据管道接口统一接入各工站，以 Agent 驱动实验任务的输入输出与流程编排；底层依托 CLI 自动化执行命令与脚本，完成调度、管控与结果回传。构成从任务定义到湿实验闭环的整体数字底座。",
+        "en": "An execution digital engine for 24×7 automated labs—exploring task orchestration and wet-lab closed loops. Workstation data-pipeline interfaces unify access across stations; Agents drive task I/O and workflow orchestration, while CLI automation executes commands and scripts for scheduling, control, and result feedback—forming the end-to-end digital foundation from task definition to wet-lab execution."
       },
       "tags": {
-        "zh": ["实验室", "Agent", "CLI"],
-        "en": ["Lab", "Agent", "CLI"]
+        "zh": [
+          "实验室",
+          "Agent",
+          "CLI"
+        ],
+        "en": [
+          "Lab",
+          "Agent",
+          "CLI"
+        ]
       }
     },
     {
@@ -595,14 +992,20 @@
       },
       "highlights": [
         {
-          "title": { "zh": "早期预研", "en": "Early research" },
+          "title": {
+            "zh": "早期预研",
+            "en": "Early research"
+          },
           "text": {
             "zh": "2022.12—2023.6 作为早期预研项目的主要产品设计师，从方案定义到 PRD 支撑多轮迭代。",
             "en": "Dec 2022—Jun 2023: lead product designer on early-stage research—from solution definition and PRD through multi-round iteration."
           }
         },
         {
-          "title": { "zh": "狭小空间移动", "en": "Tight-space mobility" },
+          "title": {
+            "zh": "狭小空间移动",
+            "en": "Tight-space mobility"
+          },
           "text": {
             "zh": "采用麦克纳姆轮与巡线避障模块，实现在狭小空间内对重型医疗设备的精准自主移动。",
             "en": "Mecanum wheels plus line-following and obstacle avoidance enable precise autonomous movement of heavy medical equipment in confined clinical spaces."
@@ -610,43 +1013,22 @@
         }
       ],
       "tags": {
-        "zh": ["医疗", "MVP", "Radiology", "Prototype", "PRD", "预研"],
-        "en": ["Healthcare", "MVP", "Radiology", "Prototype", "PRD", "Research"]
-      }
-    },
-    {
-      "id": "siemens-health-pathway",
-      "section": "medical",
-      "cover": "assets/images/clinical-in-hospital-pathway.webp",
-      "images": [
-        "assets/images/clinical-in-hospital-pathway.webp",
-        "assets/images/clinical-in-hospital-pathway-2.jpg",
-        "assets/images/clinical-in-hospital-pathway-3.jpg"
-      ],
-      "title": "Clinical In-hospital Pathway",
-      "description": {
-        "zh": "院内临床路径交互装置，问卷调研 + 场景原型，陈列于上海西门子创新中心。2023.3—2023.6 作为独立设计师完成设计、制作与发布。",
-        "en": "In-hospital clinical pathway interactive installation—research and scenario prototypes, showcased at Siemens Healthineers Shanghai Innovation Center. Mar—Jun 2023, delivered end-to-end as an independent designer."
-      },
-      "highlights": [
-        {
-          "title": { "zh": "独立交付", "en": "Independent delivery" },
-          "text": {
-            "zh": "2023.3—2023.6 作为独立设计师，以约 2,000 元预算独立完成设计、制作与发布全流程。",
-            "en": "Mar—Jun 2023: as an independent designer, delivered design, fabrication, and launch end-to-end on a ~¥2,000 budget."
-          }
-        },
-        {
-          "title": { "zh": "高管汇报", "en": "Executive presentation" },
-          "text": {
-            "zh": "项目成果向西门子医疗 CEO / CFO 汇报展示。",
-            "en": "Presented project outcomes to Siemens Healthineers CEO and CFO."
-          }
-        }
-      ],
-      "tags": {
-        "zh": ["医疗", "用户研究", "Installation", "独立设计"],
-        "en": ["Healthcare", "Research", "Installation", "Independent"]
+        "zh": [
+          "医疗",
+          "MVP",
+          "Radiology",
+          "Prototype",
+          "PRD",
+          "预研"
+        ],
+        "en": [
+          "Healthcare",
+          "MVP",
+          "Radiology",
+          "Prototype",
+          "PRD",
+          "Research"
+        ]
       }
     },
     {
@@ -658,7 +1040,10 @@
         "assets/images/hero-slide-3.webp",
         "assets/images/SiePA-2.jpg"
       ],
-      "title": { "zh": "SiePA · 智能预测维护", "en": "SiePA · Predictive maintenance" },
+      "title": {
+        "zh": "SiePA · 智能预测维护",
+        "en": "SiePA · Predictive maintenance"
+      },
       "summary": {
         "zh": "工业 AI 预测性维护系统与 3D 泵组视觉标准——多维数据分析、大屏交付与设备资产可视化一体建设。",
         "en": "Industrial AI predictive maintenance plus 3D pump-skid visual standards—analytics, dashboard delivery, and equipment visualization in one program."
@@ -705,42 +1090,60 @@
       },
       "highlights": [
         {
-          "title": { "zh": "多维度过程数据分析", "en": "Multi-dimensional process analytics" },
+          "title": {
+            "zh": "多维度过程数据分析",
+            "en": "Multi-dimensional process analytics"
+          },
           "text": {
             "zh": "整合温度、压力、流量等生产过程信号，进行跨维度关联分析，从分散指标中识别设备异常模式与风险趋势。",
             "en": "Correlates temperature, pressure, flow, and other process signals across dimensions—surfacing anomaly patterns and risk trends from scattered plant metrics."
           }
         },
         {
-          "title": { "zh": "实时运行状态评估", "en": "Real-time health assessment" },
+          "title": {
+            "zh": "实时运行状态评估",
+            "en": "Real-time health assessment"
+          },
           "text": {
             "zh": "持续评估设备运行健康度，将模型输出转化为可读的监控视图，帮助运维人员快速判断当前状态与关注优先级。",
             "en": "Continuously assesses equipment health—translating model output into readable monitoring views so operators can judge status and priorities at a glance."
           }
         },
         {
-          "title": { "zh": "预测性维护升级", "en": "Predictive maintenance upgrade" },
+          "title": {
+            "zh": "预测性维护升级",
+            "en": "Predictive maintenance upgrade"
+          },
           "text": {
             "zh": "从故障后维修转向事前预警与计划性维护，降低非计划停机风险，提升产线连续性与维护效率。",
             "en": "Shifts from break-fix to early warning and planned maintenance—reducing unplanned downtime and improving line continuity and maintenance efficiency."
           }
         },
         {
-          "title": { "zh": "工业 AI 大屏交付", "en": "Industrial AI dashboard delivery" },
+          "title": {
+            "zh": "工业 AI 大屏交付",
+            "en": "Industrial AI dashboard delivery"
+          },
           "text": {
             "zh": "建立大屏组件规范与交付逻辑，从视觉风格到高保真原型一体走查，保障复杂 AI 监控界面的一致性与可落地性。",
             "en": "Established large-screen component specs and delivery logic—from visual language to hi-fi prototypes and design reviews—keeping complex AI monitoring UIs consistent and shippable."
           }
         },
         {
-          "title": { "zh": "3D 泵组统一渲染", "en": "Unified 3D pump-skid rendering" },
+          "title": {
+            "zh": "3D 泵组统一渲染",
+            "en": "Unified 3D pump-skid rendering"
+          },
           "text": {
             "zh": "以 Keyshot 建立泵组设备统一渲染标准，输出风格一致的高质量 3D 资产，支撑 SiePA 界面中的设备可视化呈现。",
             "en": "Keyshot-based unified rendering standards for pump skids—consistent, high-quality 3D assets that power equipment visualization across the SiePA UI."
           }
         },
         {
-          "title": { "zh": "360° 交互与设备模板", "en": "360° interaction & equipment templates" },
+          "title": {
+            "zh": "360° 交互与设备模板",
+            "en": "360° interaction & equipment templates"
+          },
           "text": {
             "zh": "制作 360° 交互浏览序列，沉淀 SiePA 设备类型模板与工程图视觉规范，让运维场景中的设备认知更直观、更统一。",
             "en": "360° interactive viewing sequences plus SiePA equipment-type templates and engineering drawing standards—more intuitive, consistent equipment recognition in ops contexts."
@@ -748,8 +1151,20 @@
         }
       ],
       "tags": {
-        "zh": ["工业AI", "预测性维护", "3D可视化", "Design System", "B端"],
-        "en": ["Industrial AI", "Predictive maintenance", "3D visualization", "Design System", "B2B"]
+        "zh": [
+          "工业AI",
+          "预测性维护",
+          "3D可视化",
+          "Design System",
+          "B端"
+        ],
+        "en": [
+          "Industrial AI",
+          "Predictive maintenance",
+          "3D visualization",
+          "Design System",
+          "B2B"
+        ]
       }
     },
     {
@@ -763,7 +1178,10 @@
         "assets/images/siePA-mobile-3.jpg",
         "assets/images/siePA-mobile-4.jpg"
       ],
-      "title": { "zh": "SiePA Mobile · 工单运维", "en": "SiePA Mobile · Work orders" },
+      "title": {
+        "zh": "SiePA Mobile · 工单运维",
+        "en": "SiePA Mobile · Work orders"
+      },
       "summary": {
         "zh": "SiePA 移动端工单运维与 Maintenance Copilot「小西」——移动场景信息架构与工业 AI 对话体验一体设计。",
         "en": "SiePA mobile work-order ops and Maintenance Copilot—mobile IA and industrial AI conversation design in one program."
@@ -774,28 +1192,40 @@
       },
       "highlights": [
         {
-          "title": { "zh": "移动端信息架构", "en": "Mobile information architecture" },
+          "title": {
+            "zh": "移动端信息架构",
+            "en": "Mobile information architecture"
+          },
           "text": {
             "zh": "围绕现场运维动线重构首页结构，突出当日任务与设备状态，让移动端成为 Web 的补充而非重复。",
             "en": "Rebuilt mobile home IA around field ops flows—today's tasks and device status first, so mobile complements the web dashboard instead of duplicating it."
           }
         },
         {
-          "title": { "zh": "工单与备件管理", "en": "Work orders & spare parts" },
+          "title": {
+            "zh": "工单与备件管理",
+            "en": "Work orders & spare parts"
+          },
           "text": {
             "zh": "支持维修任务跟进、设备状态查看与备件批量管理，覆盖一线人员高频操作场景，提升现场响应效率。",
             "en": "Maintenance task tracking, device status views, and spare-parts batch management—covering high-frequency field workflows for faster on-site response."
           }
         },
         {
-          "title": { "zh": "Copilot IP · 小西", "en": "Copilot IP · Xiaoxi" },
+          "title": {
+            "zh": "Copilot IP · 小西",
+            "en": "Copilot IP · Xiaoxi"
+          },
           "text": {
             "zh": "打造 Maintenance Copilot「小西」工业 AI 角色 IP，建立可识别的品牌符号，增强智能助手在 B 端场景中的信任感与亲和力。",
             "en": "Built Maintenance Copilot「Xiaoxi」as a recognizable industrial AI character—brand symbols that add trust and approachability to the assistant in B2B contexts."
           }
         },
         {
-          "title": { "zh": "AI 对话界面", "en": "AI conversational UI" },
+          "title": {
+            "zh": "AI 对话界面",
+            "en": "AI conversational UI"
+          },
           "text": {
             "zh": "设计符号化对话界面与交互范式，适配工业审美与 AI 工作流，支撑智能问答、诊断引导等运维辅助能力的一致体验。",
             "en": "Symbolic conversational UI and interaction patterns aligned with industrial aesthetics and AI workflows—consistent experience for smart Q&A, diagnostic guidance, and ops assistance."
@@ -803,8 +1233,20 @@
         }
       ],
       "tags": {
-        "zh": ["移动端", "工单运维", "Copilot", "AI", "B端"],
-        "en": ["Mobile", "Work orders", "Copilot", "AI", "B2B"]
+        "zh": [
+          "移动端",
+          "工单运维",
+          "Copilot",
+          "AI",
+          "B端"
+        ],
+        "en": [
+          "Mobile",
+          "Work orders",
+          "Copilot",
+          "AI",
+          "B2B"
+        ]
       }
     },
     {
@@ -824,8 +1266,16 @@
         "en": "UAL thesis demo—MediaPipe eye tracking, Agent Q&A knowledge base, web integration proof."
       },
       "tags": {
-        "zh": ["Demo", "Agent", "UAL"],
-        "en": ["Demo", "Agent", "UAL"]
+        "zh": [
+          "Demo",
+          "Agent",
+          "UAL"
+        ],
+        "en": [
+          "Demo",
+          "Agent",
+          "UAL"
+        ]
       }
     },
     {
@@ -850,21 +1300,30 @@
       },
       "highlights": [
         {
-          "title": { "zh": "实时心率同步", "en": "Live heartbeat sync" },
+          "title": {
+            "zh": "实时心率同步",
+            "en": "Live heartbeat sync"
+          },
           "text": {
             "zh": "参与者握住传感器，3D 心脏与数据流随真实心率加速——把不可见的生理信号变成可被共同观看的节律。",
             "en": "Holding the sensor drives a 3D heart and data streams at the participant's real heart rate—turning an invisible signal into a shared rhythm."
           }
         },
         {
-          "title": { "zh": "London Tech Week 展出", "en": "Shown at London Tech Week" },
+          "title": {
+            "zh": "London Tech Week 展出",
+            "en": "Shown at London Tech Week"
+          },
           "text": {
             "zh": "2025.4—2025.5 作为 UAL Creative Computing Institute 作品在 London Tech Week 展出，现场验证传感、可视化与观众交互。",
             "en": "Apr–May 2025: exhibited with UAL Creative Computing Institute at London Tech Week—validating sensing, visualization, and audience interaction on the floor."
           }
         },
         {
-          "title": { "zh": "传感 × 可视化管线", "en": "Sensing × visualization pipeline" },
+          "title": {
+            "zh": "传感 × 可视化管线",
+            "en": "Sensing × visualization pipeline"
+          },
           "text": {
             "zh": "Arduino 采集心率，TouchDesigner 驱动粒子心脏与代码流——一条可演示的软硬件验证链路。",
             "en": "Arduino captures heart rate; TouchDesigner drives the particle heart and code streams—a demonstrable hardware-to-visual pipeline."
@@ -872,8 +1331,69 @@
         }
       ],
       "tags": {
-        "zh": ["Demo", "装置", "Arduino", "UAL"],
-        "en": ["Demo", "Installation", "Arduino", "UAL"]
+        "zh": [
+          "Demo",
+          "装置",
+          "Arduino",
+          "UAL"
+        ],
+        "en": [
+          "Demo",
+          "Installation",
+          "Arduino",
+          "UAL"
+        ]
+      }
+    },
+    {
+      "id": "siemens-health-pathway",
+      "section": "demo",
+      "cover": "assets/images/clinical-in-hospital-pathway.webp",
+      "images": [
+        "assets/images/clinical-in-hospital-pathway.webp",
+        "assets/images/clinical-in-hospital-pathway-2.jpg",
+        "assets/images/clinical-in-hospital-pathway-3.jpg"
+      ],
+      "title": "Clinical In-hospital Pathway",
+      "description": {
+        "zh": "院内临床路径交互装置，问卷调研 + 场景原型，陈列于上海西门子创新中心。2023.3—2023.6 作为独立设计师完成设计、制作与发布。",
+        "en": "In-hospital clinical pathway interactive installation—research and scenario prototypes, showcased at Siemens Healthineers Shanghai Innovation Center. Mar—Jun 2023, delivered end-to-end as an independent designer."
+      },
+      "highlights": [
+        {
+          "title": {
+            "zh": "独立交付",
+            "en": "Independent delivery"
+          },
+          "text": {
+            "zh": "2023.3—2023.6 作为独立设计师，以约 2,000 元预算独立完成设计、制作与发布全流程。",
+            "en": "Mar—Jun 2023: as an independent designer, delivered design, fabrication, and launch end-to-end on a ~¥2,000 budget."
+          }
+        },
+        {
+          "title": {
+            "zh": "高管汇报",
+            "en": "Executive presentation"
+          },
+          "text": {
+            "zh": "项目成果向西门子医疗 CEO / CFO 汇报展示。",
+            "en": "Presented project outcomes to Siemens Healthineers CEO and CFO."
+          }
+        }
+      ],
+      "tags": {
+        "zh": [
+          "医疗",
+          "用户研究",
+          "Installation",
+          "独立设计"
+        ],
+        "en": [
+          "Healthcare",
+          "Research",
+          "Installation",
+          "Independent"
+        ]
       }
     }
   ]

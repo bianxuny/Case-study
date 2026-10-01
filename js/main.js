@@ -26,7 +26,7 @@ import {
   renderSkillPipeline,
   destroySkillPipeline,
 } from './skill-pipeline.js';
-import { renderContactFooter, formatPhoneDisplay, phoneTelHref } from './contact-footer.js';
+import { renderContactFooter } from './contact-footer.js';
 
 /** @type {object|null} */
 let portfolioData = null;
@@ -106,7 +106,7 @@ async function loadPortfolio() {
 /** @param {object} meta @param {import('./i18n.js').Locale} locale */
 function applyMeta(meta, locale) {
   const name = txt(meta.name, locale);
-  document.title = `${name} — Portfolio`;
+  document.title = name;
 
   const desc = txt(meta.description, locale);
   const metaDesc = document.querySelector('meta[name="description"]');
@@ -210,20 +210,6 @@ function renderAbout(about, locale) {
 
   const bio = document.querySelector('[data-about="bio"]');
   if (bio) bio.textContent = txt(about.bio, locale);
-
-  const contactEl = document.getElementById('about-contact');
-  if (contactEl) {
-    const email = about.email || '';
-    const phone = about.phone || '';
-    const items = [
-      email &&
-        `<li><a class="about-contact__link" href="mailto:${email}"><span class="about-contact__label text-label-01">${txt(UI.sidebarEmail, locale)}</span><span class="about-contact__value">${email}</span></a></li>`,
-      phone &&
-        `<li><a class="about-contact__link" href="${phoneTelHref(phone)}"><span class="about-contact__label text-label-01">${txt(UI.sidebarPhone, locale)}</span><span class="about-contact__value">${formatPhoneDisplay(phone)}</span></a></li>`,
-    ].filter(Boolean);
-    contactEl.hidden = !items.length;
-    contactEl.innerHTML = items.join('');
-  }
 
   const focus = document.getElementById('about-focus');
   if (focus && about.focus) {

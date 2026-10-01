@@ -75,19 +75,17 @@ export function renderSidebarAboutHtml(about, locale) {
     ? `<div class="sidebar-about__contact">${contactItems.join('')}</div>`
     : '';
 
-  const collapsed = document.body?.dataset?.page === 'blog';
-
   return `
     <li class="page-navigation__section page-navigation__section--about">
-      <button type="button" class="page-navigation__section-toggle" aria-expanded="${collapsed ? 'false' : 'true'}"
+      <button type="button" class="page-navigation__section-toggle" aria-expanded="true"
               aria-controls="sidebar-about">
         <span>${label}</span>
-        <svg class="page-navigation__chevron${collapsed ? ' page-navigation__chevron--collapsed' : ''}" focusable="false" preserveAspectRatio="xMidYMid meet"
+        <svg class="page-navigation__chevron" focusable="false" preserveAspectRatio="xMidYMid meet"
           fill="currentColor" width="16" height="16" viewBox="0 0 32 32" aria-hidden="true">
           <path d="M16 10L26 20H6z"></path>
         </svg>
       </button>
-      <div class="sidebar-about page-navigation__sublist${collapsed ? ' page-navigation__sublist--collapsed' : ''}" id="sidebar-about" role="region"
+      <div class="sidebar-about page-navigation__sublist" id="sidebar-about" role="region"
            aria-label="${label}">
         <img class="sidebar-about__photo" src="${imageSrc}" alt="${imageAlt}" width="758" height="968"
              loading="lazy" decoding="async" />
