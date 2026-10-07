@@ -102,18 +102,13 @@
 
 .experience-timeline__rail {
   position: relative;
-  min-height: 3.35rem;
+  min-height: 3.75rem;
   margin: 0;
   padding: 0;
   list-style: none;
 }
 
-.experience-timeline__rail--work {
-  min-height: calc(3.35rem + var(--stagger-max, 0) * 3rem);
-}
-
 .experience-timeline__rail--education {
-  min-height: calc(3.35rem + var(--stagger-max, 0) * 3rem);
   margin-bottom: var(--space-10);
 }
 
@@ -288,20 +283,26 @@
   position: absolute;
   left: 0;
   bottom: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
   width: max-content;
-  transform: translateX(-50%) translateY(calc(var(--stagger, 0) * -3rem));
+  max-width: 9.5rem;
+  min-height: 3.5rem;
+  transform: translateX(-50%);
   opacity: var(--weight, 1);
 }
 
 .experience-timeline__card:hover,
 .experience-timeline__card:focus-within {
   opacity: 1;
+  z-index: 2;
 }
 
 .experience-timeline__rail--education .experience-timeline__card {
   top: 0;
   bottom: auto;
-  transform: translateX(-50%) translateY(calc(var(--stagger, 0) * 3rem));
+  justify-content: flex-start;
 }
 
 .experience-timeline__period {
@@ -326,6 +327,9 @@
 }
 
 .experience-timeline__org-name {
+  max-width: 8.75rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
   white-space: nowrap;
 }
 
@@ -354,6 +358,7 @@
   letter-spacing: 0.16px;
   line-height: 1.35;
   color: var(--cds-text-secondary);
+  white-space: nowrap;
 }
 
 .experience-timeline__card--work .experience-timeline__org-name {

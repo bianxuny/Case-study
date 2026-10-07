@@ -267,21 +267,33 @@ function yearTicks(items, rangeStart, rangeEnd) {
   return ticks;
 }
 
-/** @param {object[]} entries */
-function staggerLabels(entries) {
+/**
+ * Keep labels on one baseline; nudge x when neighbours sit too close.
+ * @param {object[]} entries
+ */
+function alignLabels(entries) {
   const rows = { work: [], education: [] };
   for (const entry of entries) {
     rows[entry.kind === 'education' ? 'education' : 'work'].push(entry);
   }
 
+  /** Minimum centre-to-centre gap in viewBox units (~card half-widths). */
+  const minGap = 108;
+
   for (const row of Object.values(rows)) {
-    row.sort((a, b) => a.t - b.t);
-    let lastT = -1;
-    let level = 0;
-    for (const entry of row) {
-      level = entry.t - lastT < 0.16 ? level + 1 : 0;
-      entry.stagger = level;
-      lastT = entry.t;
+    row.sort((a, b) => a.x - b.x);
+    for (const entry of row) entry.stagger = 0;
+
+    for (let pass = 0; pass < 3; pass++) {
+      for (let i = 1; i < row.length; i++) {
+        const prev = row[i - 1];
+        const curr = row[i];
+        const gap = curr.x - prev.x;
+        if (gap >= minGap) continue;
+        const push = (minGap - gap) / 2;
+        prev.x = Math.max(PAD_X + 24, prev.x - push);
+        curr.x = Math.min(VB_W - PAD_X - 24, curr.x + push);
+      }
     }
   }
 
@@ -300,7 +312,7 @@ function renderLabelCard(entry, locale) {
     : '';
   return `
     <li class="experience-timeline__card experience-timeline__card--${entry.kind}"
-        style="left:${(entry.x / VB_W) * 100}%; --stagger:${entry.stagger}; --weight:${entry.weight}"
+        style="left:${(entry.x / VB_W) * 100}%; --weight:${entry.weight}"
              role="listitem">
       <p class="experience-timeline__period">${entry.period}</p>
       <p class="experience-timeline__org">
@@ -586,7 +598,7 @@ export function renderExperienceTimeline(timeline, locale) {
   const reduceMotion =
     typeof window !== 'undefined' && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  const labelEntries = staggerLabels(
+  const labelEntries = alignLabels(
     items.map((item) => {
       const phase = item.kind === 'education' ? PHASE_EDU : PHASE_WORK;
       const t = (item.t0 + item.t1) / 2;
@@ -605,8 +617,6 @@ export function renderExperienceTimeline(timeline, locale) {
   const eduEntries = labelEntries.filter((entry) => entry.kind === 'education');
   const workCards = workEntries.map((entry) => renderLabelCard(entry, locale)).join('');
   const eduCards = eduEntries.map((entry) => renderLabelCard(entry, locale)).join('');
-  const workStaggerMax = Math.max(0, ...workEntries.map((entry) => entry.stagger));
-  const eduStaggerMax = Math.max(0, ...eduEntries.map((entry) => entry.stagger));
 
   const years = ticks
     .map((tick) => {
@@ -639,14 +649,14 @@ export function renderExperienceTimeline(timeline, locale) {
           ${playBtn}
         </div>
       </div>
-      <ol class="experience-timeline__rail experience-timeline__rail--work" style="--stagger-max:${workStaggerMax}" role="list">${workCards}</ol>
+      <ol class="experience-timeline__rail experience-timeline__rail--work" role="list">${workCards}</ol>
       <div class="experience-timeline__stage">
         <svg class="experience-timeline__svg" viewBox="0 0 ${VB_W} ${VB_H}" role="img"
              aria-label="${escapeAttr(txt(UI.helixAria, locale))}">
           ${renderHelixScene(items, 0)}
         </svg>
       </div>
-      <ol class="experience-timeline__rail experience-timeline__rail--education" style="--stagger-max:${eduStaggerMax}" role="list">${eduCards}</ol>
+      <ol class="experience-timeline__rail experience-timeline__rail--education" role="list">${eduCards}</ol>
       <div class="experience-timeline__axis" aria-hidden="true">${years}</div>
     </figure>`;
 }

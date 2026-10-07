@@ -19,7 +19,8 @@
     "email": "bianxuny@gmail.com",
     "phone": "15268353512",
     "linkedin": "https://www.linkedin.com/in/jiayiqian/",
-    "resume": "",
+    "xiaohongshu": "https://xhslink.cn/o/lkcl4CDcPZ",
+    "resume": "assets/resume/Jiayi-Qian-Resume.pdf",
     "openToWork": {
       "zh": "开放 Product / UX 机会 · 2026",
       "en": "Open to Product / UX roles · 2026"
@@ -27,6 +28,7 @@
   },
   "featuredProjects": [
     "xtalpi-glovebox",
+    "xtalpi-neo-dispenser",
     "siemens-siepa"
   ],
   "heroCarousel": {
@@ -572,6 +574,7 @@
   "about": {
     "instagram": "https://www.instagram.com/jiayi_111111?igsh=MTZ1Zjc4OXRhNWptZA%3D%3D&utm_source=qr",
     "linkedin": "https://www.linkedin.com/in/jiayiqian/",
+    "xiaohongshu": "https://xhslink.cn/o/lkcl4CDcPZ",
     "email": "bianxuny@gmail.com",
     "phone": "15268353512",
     "sidebarImage": "assets/images/about.png",
@@ -625,12 +628,12 @@
       "id": "medical",
       "chapter": "CHAPTER 1",
       "title": {
-        "zh": "医疗 · MVP 原型",
-        "en": "Medical · MVP prototypes"
+        "zh": "医疗 · 实验室自动化",
+        "en": "Medical · Lab automation"
       },
       "subtitle": {
-        "zh": "实验室自动化 · 放射 · 临床路径 · 从 0 到 1 可演示交付",
-        "en": "Lab automation · Radiology · Clinical pathways · Demo-ready from zero to one"
+        "zh": "0-1交付 · 医疗放射 · MVP",
+        "en": "0–1 delivery · Radiology · MVP"
       }
     },
     {
@@ -663,6 +666,10 @@
       "id": "xtalpi-glovebox",
       "section": "medical",
       "featured": true,
+      "featuredBadge": {
+        "zh": "定制化交付",
+        "en": "Custom delivery"
+      },
       "cover": "assets/images/xtalpi-glovebox.webp",
       "images": [
         "assets/images/xtalpi-glovebox.webp",
@@ -670,8 +677,8 @@
         "assets/images/xtalpi-glovebox-3.jpg"
       ],
       "title": {
-        "zh": "Glove Box · 化合物筛选",
-        "en": "Glove Box · Compound screening"
+        "zh": "Glovebox · 小分筛选工作站",
+        "en": "Glovebox · Aliquot screening workstation"
       },
       "summary": {
         "zh": "化合物条件筛选与手套箱操控界面，串联从 Agent 下发实验设计到自动化实验全流程。",
@@ -804,16 +811,13 @@
       "tags": {
         "zh": [
           "实验室",
-          "Agent",
-          "2.5D",
-          "数据管道",
+          "Agent实验设计",
           "礼来制药",
           "B端"
         ],
         "en": [
           "Lab",
-          "Agent",
-          "Data pipeline",
+          "Agent experiment design",
           "Eli Lilly",
           "B2B"
         ]
@@ -822,6 +826,13 @@
     {
       "id": "xtalpi-neo-dispenser",
       "section": "medical",
+      "featured": true,
+      "featuredBadges": [
+        {
+          "zh": "上市标准品",
+          "en": "Commercial standard"
+        }
+      ],
       "cover": "assets/images/neo-dispenser-0.webp",
       "src": "assets/images/neo-dispenser-0.webp",
       "title": {
@@ -836,18 +847,14 @@
         "zh": "Neo Dispenser 作为标准品上市：解决药企毫克级粉末分装问题。作为主要软件产品经理，负责加粉、加液实验设计与操控界面。串联「上料入库 → 实验设计 → 预览分析 → 任务执行 → 结果出库」全流程，以表现层、实验设计、校验、执行结果回流四层架构，支持用户 CSV 自定义配置与 Mapview 图形化操控：快捷实验设计，覆盖 PlateMap 资源映射（对应托盘孔板和试管）、资源充足性校验到实时运行监控与结果回传。",
         "en": "Neo Dispenser launched as a standard product—addressing milligram-scale powder dispensing for pharma labs. As lead software product manager, I owned powder and liquid dispensing experiment design and control UI. End-to-end flow from loading → design → preview → execution → results, built on four layers—presentation, experiment design, validation, and result feedback—supporting user-defined CSV setup and Mapview graphical control for rapid experiment design, PlateMap resource mapping (tray wells and tubes), resource sufficiency checks, live runtime monitoring, and result export."
       },
+      "caseStudy": {
+        "role": {
+          "zh": "软件产品经理 · 前端 · 交互设计负责人",
+          "en": "Software PM · Frontend · Interaction design lead"
+        }
+      },
       "highlights": [
         {
-          "media": [
-            {
-              "type": "video",
-              "src": "assets/images/neo-dispenser-2.mp4"
-            },
-            {
-              "type": "video",
-              "src": "assets/images/neo-dispenser-3.mp4"
-            }
-          ],
           "title": {
             "zh": "毫克级加粉标准品",
             "en": "Milligram-scale standard product"
@@ -890,16 +897,14 @@
       ],
       "tags": {
         "zh": [
-          "标准品",
           "加粉加液",
-          "PlateMap",
-          "图形化操作界面"
+          "图形化操作界面",
+          "数字引擎"
         ],
         "en": [
-          "Standard product",
           "Powder & liquid",
-          "PlateMap",
-          "Graphical control UI"
+          "Graphical control UI",
+          "Digital engine"
         ]
       }
     },
@@ -907,9 +912,11 @@
       "id": "xtalpi-hivepi",
       "section": "medical",
       "confidential": true,
-      "cover": "assets/images/hivepi/cover.webp",
+      "cover": "assets/images/hivepi/cover.png",
+      "coverZoom": 1.28,
+      "coverOffsetY": "-5%",
       "images": [
-        "assets/images/hivepi/cover.webp",
+        "assets/images/hivepi/cover.png",
         "assets/images/hivepi/hero.png"
       ],
       "title": {
@@ -939,10 +946,10 @@
       "id": "xtalpi-autonomous-lab",
       "section": "medical",
       "confidential": true,
-      "cover": "assets/images/autonomous-lab/cover.webp",
+      "cover": "assets/images/autonomous-lab/hover.png",
       "hover": "assets/images/autonomous-lab/hover.png",
       "images": [
-        "assets/images/autonomous-lab/cover.webp"
+        "assets/images/autonomous-lab/hover.png"
       ],
       "title": {
         "zh": "ALO · 自主实验室",

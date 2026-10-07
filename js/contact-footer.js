@@ -75,11 +75,18 @@ export function renderContactFooter(data, locale) {
       value: handleFromUrl(contact.linkedin),
       external: true,
     },
+    contact.xiaohongshu && {
+      href: contact.xiaohongshu,
+      label: txt(UI.footerXiaohongshu, locale),
+      value: txt(UI.footerXiaohongshu, locale),
+      external: true,
+    },
     contact.resume && {
       href: contact.resume,
       label: txt(UI.footerResume, locale),
       value: txt(UI.footerResume, locale),
-      external: true,
+      external: false,
+      download: true,
     },
     instagram && {
       href: instagram,
@@ -92,7 +99,7 @@ export function renderContactFooter(data, locale) {
   linksEl.innerHTML = links
     .map(
       (link) => `
-        <a class="site-footer__cell" href="${escapeHtml(link.href)}"${link.external ? ' target="_blank" rel="noopener noreferrer"' : ''}>
+        <a class="site-footer__cell" href="${escapeHtml(link.href)}"${link.external ? ' target="_blank" rel="noopener noreferrer"' : ''}${link.download ? ' download' : ''}>
           <span class="site-footer__cell-head">
             <span class="site-footer__cell-label text-label-01">${escapeHtml(link.label)}</span>
             <span class="site-footer__cell-arrow" aria-hidden="true">→</span>

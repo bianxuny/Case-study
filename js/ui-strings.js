@@ -34,6 +34,7 @@ export const UI = {
   sidebarMoreAbout: { zh: '更多关于我', en: 'More about me' },
   sidebarInstagram: { zh: 'Instagram（新窗口打开）', en: 'Instagram (opens in new tab)' },
   sidebarLinkedIn: { zh: 'LinkedIn（新窗口打开）', en: 'LinkedIn (opens in new tab)' },
+  sidebarXiaohongshu: { zh: '小红书（新窗口打开）', en: 'Xiaohongshu (opens in new tab)' },
   sidebarPresent: { zh: '至今', en: 'Present' },
   sidebarYearAxis: { zh: '年份', en: 'Year' },
   helixAria: {
@@ -58,6 +59,7 @@ export const UI = {
   footerEmail: { zh: '邮件', en: 'Email' },
   footerPhone: { zh: '电话', en: 'Phone' },
   footerLinkedIn: { zh: 'LinkedIn', en: 'LinkedIn' },
+  footerXiaohongshu: { zh: '小红书', en: 'Xiaohongshu' },
   footerResume: { zh: '下载简历', en: 'Download résumé' },
   footerInstagram: { zh: 'Instagram', en: 'Instagram' },
   caseStudyRole: { zh: '角色', en: 'Role' },

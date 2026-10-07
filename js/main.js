@@ -85,6 +85,7 @@ function renderSidebar(data, locale) {
 /** @param {object} data @param {import('./i18n.js').Locale} locale */
 function renderPageContent(data, locale) {
   applyMeta(data.meta, locale);
+  renderHeroResume(data.contact, locale);
   renderHeroCarousel(data.heroCarousel, locale);
   renderStats(data.stats, locale);
   renderHighlights(data.highlights, locale);
@@ -95,6 +96,24 @@ function renderPageContent(data, locale) {
   renderContactFooter(data, locale);
   updateLangSwitcher(locale);
   updateThemeToggle(locale);
+}
+
+/** @param {object} [contact] @param {import('./i18n.js').Locale} locale */
+function renderHeroResume(contact, locale) {
+  const wrap = document.getElementById('hero-actions');
+  const link = document.getElementById('hero-resume');
+  if (!wrap || !link) return;
+
+  const resume = contact?.resume || '';
+  if (!resume) {
+    wrap.hidden = true;
+    return;
+  }
+
+  wrap.hidden = false;
+  link.href = resume;
+  link.setAttribute('download', '');
+  link.textContent = txt(UI.footerResume, locale);
 }
 
 async function loadPortfolio() {

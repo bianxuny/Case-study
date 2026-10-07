@@ -33,12 +33,31 @@ export function createPortfolioCard(item, locale, previewFallback = '') {
 
   const cardBadge = item.confidential
     ? `<span class="content-card__badge content-card__badge--confidential text-label-01">${carbonIconLocked(12)}${txt(UI.confidentialLabel, locale)}</span>`
-    : item.featured
-      ? `<span class="content-card__badge content-card__badge--featured text-label-01">${txt(UI.featuredLabel, locale)}</span>`
-      : '';
+    : (() => {
+        const badges = Array.isArray(item.featuredBadges)
+          ? item.featuredBadges
+          : item.featured
+            ? [item.featuredBadge || UI.featuredLabel]
+            : [];
+        if (!badges.length) return '';
+        return `<div class="content-card__badges">${badges
+          .map(
+            (badge) =>
+              `<span class="content-card__badge content-card__badge--featured text-label-01">${txt(badge, locale)}</span>`
+          )
+          .join('')}</div>`;
+      })();
 
+  const coverVars = [];
+  if (typeof item.coverZoom === 'number' && item.coverZoom > 0) {
+    coverVars.push(`--cover-zoom:${item.coverZoom}`);
+  }
+  if (item.coverOffsetY) {
+    coverVars.push(`--cover-offset-y:${item.coverOffsetY}`);
+  }
+  const coverStyle = coverVars.length ? ` style="${coverVars.join(';')}"` : '';
   const coverHtml = hasCover
-    ? `<div class="content-card__image-wrap">${cardBadge}<img src="${coverSrc}" alt="" loading="lazy" decoding="async" /></div>`
+    ? `<div class="content-card__image-wrap"${coverStyle}>${cardBadge}<img src="${coverSrc}" alt="" loading="lazy" decoding="async" /></div>`
     : '';
 
   card.innerHTML = `
