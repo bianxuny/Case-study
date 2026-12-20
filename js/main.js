@@ -22,6 +22,7 @@ import { getLocale, setLocale, sidebarLabel, txt } from './i18n.js';
 import { getTheme, toggleTheme } from './theme.js';
 import { initPageLoader, markAppReady, updateLoaderCopy, warmupPortfolioMedia } from './loader.js';
 import { UI } from './ui-strings.js';
+import { initWechatQr } from './wechat-qr.js';
 import {
   renderSkillPipeline,
   destroySkillPipeline,
@@ -58,6 +59,7 @@ async function init() {
       document.getElementById('page-nav-toggle')?.click();
     });
 
+    initWechatQr();
     initScrollReveal();
     const gallery = document.getElementById('gallery-sections');
     initVideoHoverPlay(gallery);

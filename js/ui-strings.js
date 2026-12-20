@@ -35,6 +35,7 @@ export const UI = {
   sidebarInstagram: { zh: 'Instagram（新窗口打开）', en: 'Instagram (opens in new tab)' },
   sidebarLinkedIn: { zh: 'LinkedIn（新窗口打开）', en: 'LinkedIn (opens in new tab)' },
   sidebarXiaohongshu: { zh: '小红书（新窗口打开）', en: 'Xiaohongshu (opens in new tab)' },
+  sidebarWechat: { zh: '微信二维码', en: 'WeChat QR code' },
   sidebarPresent: { zh: '至今', en: 'Present' },
   sidebarYearAxis: { zh: '年份', en: 'Year' },
   helixAria: {

@@ -79,16 +79,16 @@ export function createGallerySection(section, items, locale, emptyLabel, preview
   el.id = section.id;
   el.setAttribute('aria-labelledby', `${section.id}-title`);
 
-  const sortedItems = [...items].sort((a, b) => Number(Boolean(b.featured)) - Number(Boolean(a.featured)));
+  const orderedItems = items;
 
   const masonry = document.createElement('div');
   masonry.className = 'masonry masonry--gallery';
   masonry.setAttribute('role', 'list');
 
-  if (sortedItems.length === 0) {
+  if (orderedItems.length === 0) {
     masonry.innerHTML = `<div class="empty-state"><p class="text-body-02 text-text-secondary">${emptyLabel}</p></div>`;
   } else {
-    sortedItems.forEach((item) => {
+    orderedItems.forEach((item) => {
       const card = createPortfolioCard(item, locale, previewFallback);
       card.setAttribute('role', 'listitem');
       masonry.appendChild(card);

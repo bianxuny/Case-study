@@ -591,8 +591,8 @@
       "en": "Jiayi"
     },
     "sidebarSummary": {
-      "zh": "产品经理与产品设计师，聚焦医疗、工业 B 端与实验室自动化。",
-      "en": "Product manager and designer across healthcare, industrial B2B, and lab automation."
+      "zh": "产品经理与产品设计师，聚焦医疗、工业 B 端与实验室自动化。Cursor 前端 1.5 年开发测试调试经验，将创新思维运用于实践，一直在路上...",
+      "en": "Product manager and designer across healthcare, industrial B2B, and lab automation. 1.5 years of frontend development, testing, and debugging experience with Cursor—putting creative thinking into practice, always on the way..."
     },
     "bio": {
       "zh": "不想被 PM、UX、UI、工业设计等标签框住。我更关注基于数据管道的建模与场景应用——在 AI 时代快速迭代，把经验沉淀为可复用的能力，并持续推进到可交付、可落地的结果。通过设计与创新，去解决或平衡复杂场景——在多重约束与诉求之间，寻找到可推进的路径与目标。",
@@ -632,25 +632,13 @@
         "en": "Medical · Lab automation"
       },
       "subtitle": {
-        "zh": "0-1交付 · 医疗放射 · MVP",
-        "en": "0–1 delivery · Radiology · MVP"
-      }
-    },
-    {
-      "id": "industrial",
-      "chapter": "CHAPTER 2",
-      "title": {
-        "zh": "工业 · Design System",
-        "en": "Industrial · Design System"
-      },
-      "subtitle": {
-        "zh": "SiePA · 组件规范与走查",
-        "en": "SiePA · Components & design reviews"
+        "zh": "0-1交付 · 医疗放射 · MVP · SiePA 组件规范与走查",
+        "en": "0–1 delivery · Radiology · MVP · SiePA components & design reviews"
       }
     },
     {
       "id": "demo",
-      "chapter": "CHAPTER 3",
+      "chapter": "CHAPTER 2",
       "title": {
         "zh": "Demo · 研究验证",
         "en": "Demo · Research validation"
@@ -667,8 +655,8 @@
       "section": "medical",
       "featured": true,
       "featuredBadge": {
-        "zh": "定制化交付",
-        "en": "Custom delivery"
+        "zh": "2026 Q1-Q3 定制化交付",
+        "en": "2026 Q1-Q3 custom delivery"
       },
       "cover": "assets/images/xtalpi-glovebox.webp",
       "images": [
@@ -824,13 +812,68 @@
       }
     },
     {
+      "id": "glovebox-delivery-2026q2",
+      "section": "medical",
+      "cover": "assets/images/glovebox-delivery.jpg",
+      "images": [
+        "assets/images/glovebox-delivery.jpg"
+      ],
+      "title": {
+        "zh": "Glovebox · 小分筛选工作站",
+        "en": "Glovebox · Aliquot screening workstation"
+      },
+      "summary": {
+        "zh": "初代交付现场：整机包含机械臂、物料仓与工控屏，操控界面与自动化设备联动。",
+        "en": "On-site first delivery: robotic arms, material storage, and the industrial control display, with the control UI driving automated execution."
+      },
+      "highlights": [
+        {
+          "title": {
+            "zh": "软硬件联动",
+            "en": "Hardware/software integration"
+          },
+          "text": {
+            "zh": "操控界面与机械臂、物料仓等设备模块打通，支持实验全流程的自动化执行。",
+            "en": "Control UI connected to robotic arms, material storage, and other modules for automated end-to-end execution."
+          }
+        }
+      ],
+      "featuredBadges": [
+        {
+          "zh": "2026 Q2 0-1 初代交付",
+          "en": "2026 Q2 0-1 first delivery"
+        }
+      ]
+    },
+    {
+      "id": "agentic-lab-orchestra",
+      "section": "medical",
+      "confidential": true,
+      "cover": "assets/images/agentic-lab-orchestra.jpg",
+      "images": [
+        "assets/images/agentic-lab-orchestra.jpg"
+      ],
+      "title": {
+        "zh": "Agentic Lab Orchestra",
+        "en": "Agentic Lab Orchestra"
+      },
+      "summary": {
+        "zh": "自主平台实验流程：投料-开设-反应监测-后处理-发货，预留数据接口。（保密项目，内容有限展示）",
+        "en": "Autonomous platform experiment flow: loading → setup → reaction monitoring → post-processing → shipping, with reserved data interfaces. (Confidential—limited public detail.)"
+      },
+      "description": {
+        "zh": "自主平台实验流程（投料-开设-反应监测-后处理-发货），预留数据接口。",
+        "en": "Autonomous platform experiment flow (loading, setup, reaction monitoring, post-processing, shipping) with reserved data interfaces."
+      }
+    },
+    {
       "id": "xtalpi-neo-dispenser",
       "section": "medical",
       "featured": true,
       "featuredBadges": [
         {
-          "zh": "上市标准品",
-          "en": "Commercial standard"
+          "zh": "调度仿真预研",
+          "en": "Scheduling simulation research"
         }
       ],
       "cover": "assets/images/neo-dispenser-0.webp",
@@ -909,38 +952,76 @@
       }
     },
     {
-      "id": "xtalpi-hivepi",
+      "id": "xtalpi-neo-dispenser-2",
       "section": "medical",
-      "confidential": true,
-      "cover": "assets/images/hivepi/cover.png",
-      "coverZoom": 1.28,
-      "coverOffsetY": "-5%",
+      "featuredBadges": [
+        {
+          "zh": "2025-2026 上市迭代升级",
+          "en": "2025-2026 commercial iteration"
+        }
+      ],
+      "cover": "assets/images/neo-dispenser-1.jpg",
+      "src": "assets/images/neo-dispenser-1.jpg",
       "images": [
-        "assets/images/hivepi/cover.png",
-        "assets/images/hivepi/hero.png"
+        "assets/images/neo-dispenser-1.jpg"
       ],
       "title": {
-        "zh": "HivePi · 物料管道仓",
-        "en": "HivePi · Material pipeline vault"
+        "zh": "Neo Dispenser · 灵动勺 二代",
+        "en": "Neo Dispenser · Smart Spoon Gen 2"
       },
       "summary": {
-        "zh": "面向实验室的物料管道仓概念系统，探索高密存储与自动化流转。（保密项目，内容有限展示）",
-        "en": "A material pipeline vault concept for labs—exploring high-density storage and automated flow. (Confidential—limited public detail.)"
+        "zh": "迭代图形化操控与维护操作 SOP 体验，带领团队完成 2027 年红点奖申报。",
+        "en": "Iterated graphical control and maintenance SOP experience, leading the team through the 2027 Red Dot submission."
       },
       "description": {
-        "zh": "晶泰科技实验室自动化方向的概念项目。负责产品概念与展示层面的信息梳理，更多细节因保密暂不便公开。",
-        "en": "A concept project in XtalPi lab automation. I contributed to product concept and presentation structure; further details remain confidential."
+        "zh": "灵动勺二代在标准品基础上迭代图形化操控体验，重构维护操作的 SOP 流程；作为团队负责人推进 2027 年红点设计奖申报。",
+        "en": "Smart Spoon Gen 2 iterates the graphical control experience on top of the standard product and reworks the maintenance SOP flow; led the team through the 2027 Red Dot Design Award submission."
       },
+      "highlights": [
+        {
+          "title": {
+            "zh": "图形化操控迭代",
+            "en": "Graphical control iteration"
+          },
+          "text": {
+            "zh": "在既有交互框架上打磨操控界面，降低复杂操作的学习成本。",
+            "en": "Refined the control UI on the existing interaction framework to lower the learning curve for complex operations."
+          }
+        },
+        {
+          "title": {
+            "zh": "维护操作 SOP 体验",
+            "en": "Maintenance SOP experience"
+          },
+          "text": {
+            "zh": "梳理并重构维护操作的标准化流程，让现场维护更清晰、更可执行。",
+            "en": "Restructured the standardized maintenance flow so on-site upkeep is clearer and easier to execute."
+          }
+        },
+        {
+          "title": {
+            "zh": "2027 红点奖申报",
+            "en": "2027 Red Dot submission"
+          },
+          "text": {
+            "zh": "带领团队完成 2027 年红点设计奖的申报准备与推进。",
+            "en": "Led the team through preparation and submission for the 2027 Red Dot Design Award."
+          }
+        }
+      ],
       "tags": {
         "zh": [
-          "实验室",
-          "Concept"
+          "加粉加液",
+          "图形化操作界面",
+          "实验室"
         ],
         "en": [
-          "Lab",
-          "Concept"
+          "Powder & liquid",
+          "Graphical control UI",
+          "Lab"
         ]
-      }
+      },
+      "confidential": true
     },
     {
       "id": "xtalpi-autonomous-lab",
@@ -956,91 +1037,95 @@
         "en": "ALO · Autonomous Lab"
       },
       "summary": {
-        "zh": "面向 24h×7 自动化实验室的执行数字引擎，探索任务编排与湿实验闭环。（保密项目，内容有限展示）",
-        "en": "An execution digital engine for 24×7 automated labs—exploring task orchestration and wet-lab closed loops. (Confidential—limited public detail.)"
+        "zh": "面向 24h×7 自动化实验室的 DMTA 执行数字引擎，探索任务编排与湿实验闭环。（保密项目，内容有限展示）",
+        "en": "A DMTA execution digital engine for 24×7 automated labs—exploring task orchestration and wet-lab closed loops. (Confidential—limited public detail.)"
       },
       "description": {
-        "zh": "面向 24h×7 自动化实验室的执行数字引擎，探索任务编排与湿实验闭环。通过工站数据管道接口统一接入各工站，以 Agent 驱动实验任务的输入输出与流程编排；底层依托 CLI 自动化执行命令与脚本，完成调度、管控与结果回传。构成从任务定义到湿实验闭环的整体数字底座。",
-        "en": "An execution digital engine for 24×7 automated labs—exploring task orchestration and wet-lab closed loops. Workstation data-pipeline interfaces unify access across stations; Agents drive task I/O and workflow orchestration, while CLI automation executes commands and scripts for scheduling, control, and result feedback—forming the end-to-end digital foundation from task definition to wet-lab execution."
+        "zh": "面向 24h×7 自动化实验室的 DMTA 执行数字引擎，探索任务编排与湿实验闭环。通过工站数据管道接口统一接入各工站，以 Agent 驱动实验任务的输入输出与流程编排；底层依托 CLI 自动化执行命令与脚本，完成调度、管控与结果回传。构成从任务定义到湿实验闭环的整体数字底座。",
+        "en": "A DMTA execution digital engine for 24×7 automated labs—exploring task orchestration and wet-lab closed loops. Workstation data-pipeline interfaces unify access across stations; Agents drive task I/O and workflow orchestration, while CLI automation executes commands and scripts for scheduling, control, and result feedback—forming the end-to-end digital foundation from task definition to wet-lab execution."
       },
       "tags": {
         "zh": [
-          "实验室",
-          "Agent",
-          "CLI"
+          "HITL人机回环",
+          "Agent-driven 自动化实验工作流",
+          "飞书机器人MCP"
         ],
         "en": [
-          "Lab",
-          "Agent",
-          "CLI"
+          "HITL",
+          "Agent-driven experiment workflow",
+          "Feishu bot MCP"
         ]
       }
     },
     {
-      "id": "siemens-health-longleg",
+      "id": "alo-autonomous-lab",
       "section": "medical",
-      "cover": "assets/images/auto-long-leg-collimation-1.webp",
+      "featured": true,
+      "featuredBadge": {
+        "zh": "2026 Q3-Q4 预研",
+        "en": "2026 Q3-Q4 research"
+      },
+      "cover": "assets/images/alo-autonomous-lab.jpg",
       "images": [
-        "assets/images/auto-long-leg-collimation-1.webp",
-        "assets/images/auto-long-leg-collimation-2.png",
-        "assets/images/auto-long-leg-collimation-3.png",
-        "assets/images/auto-long-leg-collimation-4.png",
-        "assets/images/auto-long-leg-collimation-5.png",
-        "assets/images/auto-long-leg-collimation-6.png"
+        "assets/images/alo-autonomous-lab.jpg"
       ],
-      "title": "Auto Long-leg Collimation",
+      "title": {
+        "zh": "ALO · 自主实验室",
+        "en": "ALO · Autonomous Lab"
+      },
       "summary": {
-        "zh": "西门子医疗 DR 长骨拼接架早期预研，主导方案定义、PRD 与临床工作流设计。",
-        "en": "Siemens Healthineers DR long-leg collimation research—solution definition, PRD, and clinical workflow."
+        "zh": "自主实验室的桌面端与移动端产品界面设计，覆盖实验登录、流程编排与服务介绍等核心场景。",
+        "en": "Desktop and mobile product UI for an autonomous lab—covering sign-in, workflow orchestration, and service introduction."
       },
       "description": {
-        "zh": "西门子医疗 · DR 长骨拼接架早期预研。2022.12—2023.6 作为主要产品设计师，定义方案、撰写 PRD，支撑多轮迭代与供应商汇报；聚焦长骨自动运输与拼接流程的临床工作流与可交付细节。",
-        "en": "Siemens Healthineers · DR long-leg collimation early research. Dec 2022—Jun 2023 as lead product designer—solution definition, PRD, multi-round iteration and vendor reviews; clinical workflow and delivery details for automated long-bone transport and stitching."
+        "zh": "ALO 自主实验室的 UI/UX 设计项目，同时面向桌面端与移动端。桌面端以分子结构可视化与登录流程为主，移动端承载服务介绍与项目咨询入口，两端共用同一套设计语言与信息结构。",
+        "en": "A UI/UX design project for the ALO autonomous lab, spanning desktop and mobile. The desktop experience centers on molecular visualization and sign-in flows, while mobile carries service introduction and project inquiry entry points—both sharing one design language and information structure."
+      },
+      "caseStudy": {
+        "role": {
+          "zh": "UI/UX 设计",
+          "en": "UI/UX design"
+        }
       },
       "highlights": [
         {
           "title": {
-            "zh": "早期预研",
-            "en": "Early research"
+            "zh": "桌面端 · 登录界面",
+            "en": "Desktop · Sign-in interface"
           },
           "text": {
-            "zh": "2022.12—2023.6 作为早期预研项目的主要产品设计师，从方案定义到 PRD 支撑多轮迭代。",
-            "en": "Dec 2022—Jun 2023: lead product designer on early-stage research—from solution definition and PRD through multi-round iteration."
+            "zh": "以分子结构可视化作为背景语境，登录表单浮于其上，兼顾品牌氛围与表单可用性。",
+            "en": "Molecular visualization sets the context, with the sign-in form layered above it—balancing brand atmosphere with form usability."
           }
         },
         {
           "title": {
-            "zh": "狭小空间移动",
-            "en": "Tight-space mobility"
+            "zh": "移动端 · 服务介绍",
+            "en": "Mobile · Service introduction"
           },
           "text": {
-            "zh": "采用麦克纳姆轮与巡线避障模块，实现在狭小空间内对重型医疗设备的精准自主移动。",
-            "en": "Mecanum wheels plus line-following and obstacle avoidance enable precise autonomous movement of heavy medical equipment in confined clinical spaces."
+            "zh": "移动端的定制合成服务介绍页，串联服务能力说明与「讨论你的项目」转化入口。",
+            "en": "A bespoke synthesis service page on mobile, connecting capability explanation with a 'Discuss your project' conversion path."
           }
         }
       ],
       "tags": {
         "zh": [
-          "医疗",
-          "MVP",
-          "Radiology",
-          "Prototype",
-          "PRD",
-          "预研"
+          "AI Workflow",
+          "桌面端",
+          "移动端"
         ],
         "en": [
-          "Healthcare",
-          "MVP",
-          "Radiology",
-          "Prototype",
-          "PRD",
-          "Research"
+          "AI Workflow",
+          "Desktop",
+          "Mobile"
         ]
-      }
+      },
+      "confidential": true
     },
     {
       "id": "siemens-siepa",
-      "section": "industrial",
+      "section": "medical",
       "featured": true,
       "cover": "assets/images/hero-slide-3.webp",
       "images": [
@@ -1161,22 +1246,24 @@
         "zh": [
           "工业AI",
           "预测性维护",
-          "3D可视化",
-          "Design System",
-          "B端"
+          "3D可视化"
         ],
         "en": [
           "Industrial AI",
           "Predictive maintenance",
-          "3D visualization",
-          "Design System",
-          "B2B"
+          "3D visualization"
         ]
-      }
+      },
+      "featuredBadges": [
+        {
+          "zh": "2025 Q3 迭代发布",
+          "en": "2025 Q3 iteration release"
+        }
+      ]
     },
     {
       "id": "siemens-mobile",
-      "section": "industrial",
+      "section": "medical",
       "cover": "assets/images/hero-slide-4.webp",
       "images": [
         "assets/images/hero-slide-4.webp",
@@ -1186,8 +1273,8 @@
         "assets/images/siePA-mobile-4.jpg"
       ],
       "title": {
-        "zh": "SiePA Mobile · 工单运维",
-        "en": "SiePA Mobile · Work orders"
+        "zh": "工单运维 Copilot",
+        "en": "Work-order ops Copilot"
       },
       "summary": {
         "zh": "SiePA 移动端工单运维与 Maintenance Copilot「小西」——移动场景信息架构与工业 AI 对话体验一体设计。",
@@ -1243,18 +1330,136 @@
         "zh": [
           "移动端",
           "工单运维",
-          "Copilot",
-          "AI",
-          "B端"
+          "Copilot"
         ],
         "en": [
           "Mobile",
           "Work orders",
-          "Copilot",
-          "AI",
-          "B2B"
+          "Copilot"
         ]
-      }
+      },
+      "featuredBadges": [
+        {
+          "zh": "2025 Q3 迭代发布",
+          "en": "2025 Q3 iteration release"
+        }
+      ]
+    },
+    {
+      "id": "auto-long-leg-collimation-aigc",
+      "section": "medical",
+      "cover": "assets/images/auto-long-leg-collimation-new.jpg",
+      "images": [
+        "assets/images/auto-long-leg-collimation-new.jpg"
+      ],
+      "title": {
+        "zh": "Auto Long-leg Collimation",
+        "en": "Auto Long-leg Collimation"
+      },
+      "summary": {
+        "zh": "西门子医疗 DR 长骨拼接架的 AIGC 渲染表现。",
+        "en": "AIGC-rendered visualization of the Siemens Healthineers DR long-leg collimation setup."
+      },
+      "description": {
+        "zh": "以 AIGC 渲染呈现西门子医疗 DR 长骨拼接架的完整影像流程：由前方的 DR 设备实时获取 X 线影像并投影显示，覆盖长骨自动运输与拼接场景。",
+        "en": "An AIGC-rendered view of the Siemens Healthineers DR long-leg collimation workflow—real-time X-ray acquisition and projection display from the DR unit in front, covering automated long-bone transport and stitching."
+      },
+      "highlights": [
+        {
+          "title": {
+            "zh": "AIGC 场景渲染",
+            "en": "AIGC scene rendering"
+          },
+          "text": {
+            "zh": "以 AIGC 生成完整检查室场景，呈现 DR 设备、患者摆位与长骨拼接的影像流程。",
+            "en": "AIGC-generated exam-room scene showing the DR unit, patient positioning, and the long-leg stitching imaging flow."
+          }
+        },
+        {
+          "title": {
+            "zh": "投影显示说明",
+            "en": "Projection display callout"
+          },
+          "text": {
+            "zh": "由前方的 DR 设备实时获取 X 线影像并投影显示，图中以标注说明成像来源与显示关系。",
+            "en": "Real-time X-ray acquisition from the DR unit in front, projected for display, with annotations clarifying the imaging source and display relationship."
+          }
+        }
+      ],
+      "featuredBadges": [
+        {
+          "zh": "2026 AIGC 渲染",
+          "en": "2026 AIGC render"
+        }
+      ]
+    },
+    {
+      "id": "siemens-health-longleg",
+      "section": "medical",
+      "cover": "assets/images/auto-long-leg-collimation-1.webp",
+      "images": [
+        "assets/images/auto-long-leg-collimation-1.webp",
+        "assets/images/auto-long-leg-collimation-2.png",
+        "assets/images/auto-long-leg-collimation-3.png",
+        "assets/images/auto-long-leg-collimation-4.png",
+        "assets/images/auto-long-leg-collimation-5.png",
+        "assets/images/auto-long-leg-collimation-6.png"
+      ],
+      "title": "Auto Long-leg Collimation",
+      "summary": {
+        "zh": "西门子医疗 DR 长骨拼接架早期预研，主导方案定义、PRD 与临床工作流设计。",
+        "en": "Siemens Healthineers DR long-leg collimation research—solution definition, PRD, and clinical workflow."
+      },
+      "description": {
+        "zh": "西门子医疗 · DR 长骨拼接架早期预研。2022.12—2023.6 作为主要产品设计师，定义方案、撰写 PRD，支撑多轮迭代与供应商汇报；聚焦长骨自动运输与拼接流程的临床工作流与可交付细节。",
+        "en": "Siemens Healthineers · DR long-leg collimation early research. Dec 2022—Jun 2023 as lead product designer—solution definition, PRD, multi-round iteration and vendor reviews; clinical workflow and delivery details for automated long-bone transport and stitching."
+      },
+      "highlights": [
+        {
+          "title": {
+            "zh": "早期预研",
+            "en": "Early research"
+          },
+          "text": {
+            "zh": "2022.12—2023.6 作为早期预研项目的主要产品设计师，从方案定义到 PRD 支撑多轮迭代。",
+            "en": "Dec 2022—Jun 2023: lead product designer on early-stage research—from solution definition and PRD through multi-round iteration."
+          }
+        },
+        {
+          "title": {
+            "zh": "狭小空间移动",
+            "en": "Tight-space mobility"
+          },
+          "text": {
+            "zh": "采用麦克纳姆轮与巡线避障模块，实现在狭小空间内对重型医疗设备的精准自主移动。",
+            "en": "Mecanum wheels plus line-following and obstacle avoidance enable precise autonomous movement of heavy medical equipment in confined clinical spaces."
+          }
+        }
+      ],
+      "tags": {
+        "zh": [
+          "医疗",
+          "MVP",
+          "Radiology",
+          "Prototype",
+          "PRD",
+          "预研"
+        ],
+        "en": [
+          "Healthcare",
+          "MVP",
+          "Radiology",
+          "Prototype",
+          "PRD",
+          "Research"
+        ]
+      },
+      "featuredBadges": [
+        {
+          "zh": "2023 Q1-Q3 预研设计",
+          "en": "2023 Q1-Q3 research design"
+        }
+      ]
     },
     {
       "id": "microcosm-thesis",
@@ -1400,6 +1605,40 @@
           "Research",
           "Installation",
           "Independent"
+        ]
+      }
+    },
+    {
+      "id": "xtalpi-hivepi",
+      "section": "medical",
+      "confidential": true,
+      "cover": "assets/images/hivepi/cover.png",
+      "coverZoom": 1.28,
+      "coverOffsetY": "-5%",
+      "images": [
+        "assets/images/hivepi/cover.png",
+        "assets/images/hivepi/hero.png"
+      ],
+      "title": {
+        "zh": "HivePi · 物料管道仓",
+        "en": "HivePi · Material pipeline vault"
+      },
+      "summary": {
+        "zh": "面向实验室的物料管道仓概念系统，探索高密存储与自动化流转。（保密项目，内容有限展示）",
+        "en": "A material pipeline vault concept for labs—exploring high-density storage and automated flow. (Confidential—limited public detail.)"
+      },
+      "description": {
+        "zh": "晶泰科技实验室自动化方向的概念项目。负责产品概念与展示层面的信息梳理，更多细节因保密暂不便公开。",
+        "en": "A concept project in XtalPi lab automation. I contributed to product concept and presentation structure; further details remain confidential."
+      },
+      "tags": {
+        "zh": [
+          "实验室",
+          "Concept"
+        ],
+        "en": [
+          "Lab",
+          "Concept"
         ]
       }
     }
