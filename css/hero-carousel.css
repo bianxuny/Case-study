@@ -63,6 +63,13 @@
   transition: opacity 480ms var(--ease-out), visibility 480ms var(--ease-out);
 }
 
+/* Re-enable interaction for actionable items inside the transparent overlay */
+.page-shell__main:has(.page-shell__hero-stack--visible) .page-section-wrapper--leadspace a,
+.page-shell__main:has(.page-shell__hero-stack--visible) .page-section-wrapper--leadspace button,
+.page-shell__main:has(.page-shell__hero-stack--visible) .leadspace__actions {
+  pointer-events: auto;
+}
+
 .page-shell__main:has(.page-shell__hero-stack--visible) .page-hero-screen .leadspace {
   flex: 1;
   display: flex;
